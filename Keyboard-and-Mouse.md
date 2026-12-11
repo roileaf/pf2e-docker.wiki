@@ -3,6 +3,7 @@
 | Key | What it does |
 | --- | --- |
 | 1 to 0 | Use that slot of the bar |
+| Alt+1 to Alt+5 | Show that page of the bar |
 | Shift+1 to Shift+4 | Use that button in the dock's side panel, such as a reaction |
 | Ctrl+K | Search |
 | Alt+D | Go to the dock. Again: the tracker, then the party frames |
@@ -20,6 +21,7 @@ Change the keys in Foundry under **Configure Controls**, in the PF2e Docker sect
 | Hit points | Damage, heal or set | |
 | Weapon on the bar | Roll the next attack | Pick another attack, or remove it |
 | Other slot on the bar | Use it | Remove it |
+| Number beside the bar | Show that page | |
 | Attack bonus in Strikes | Roll it | Choose the attack penalty |
 | Target beside End turn | Open or close its card | |
 | Condition | Raise it | Lower it |

@@ -14,7 +14,7 @@ The settings call the initiative tracker the *initiative ribbon*.
 | **Show the dock** | You | On | Show the dock on this client when you select a token you own, or for your assigned character. |
 | **Dock size** | You | 1 (0.7 to 1.4) | Make the dock larger or smaller on this client. |
 | **Colours** | You | Slate (blue-grey) | The look of the dock, the tracker and everything else from this module, on this client. |
-| **Dock bar** | You | On | Ten slots in the middle of the dock, filled to start with. Drag any dock button or a macro onto a slot to change it, or a slot off the bar to clear it; number keys 1–0 use them. |
+| **Dock bar** | You | On | Ten slots in the middle of the dock, filled to start with, and up to five pages of them. Drag anything onto a slot: a dock button, a macro, or something from a sheet, the sidebar or a compendium. Drag a slot off the bar to clear it. Number keys 1–0 use the slots, Alt+1–5 or the mouse wheel change the page. |
 | **Dock: Macros tab instead of Foundry's macro bar** | You | On | Your macros, all pages, are in a tab of the dock, and Foundry's macro bar is hidden while the dock is open. Turn this off to keep the bar under the dock instead. |
 | **Dock: leave the number keys to Foundry's macro bar** | You | On | While Foundry's macro bar is visible, keys 1–0 run its macros and the dock's slots work by clicking. Turn this off to use the keys for the dock's slots. |
 | **Dock: fold while others act** | You | On | In a fight, the dock shrinks to one line with hit points and reactions when it is not this creature's turn, and opens again on its turn. The arrow opens it in between. |
@@ -68,6 +68,7 @@ The settings call the initiative tracker the *initiative ribbon*.
 | --- | --- | --- | --- |
 | **Clock** ↻ | Everyone | On | The date and time in the top right, from the system's world clock. It shrinks to one line during an encounter. |
 | **Show the clock** | You | On | Hide the clock just for you. |
+| **Clock: where it is** | You | Beside the sidebar | At the top of the chat log it leaves the map free. While the sidebar is folded away it goes back beside it. |
 | **Clock: change the time (GM)** | You | On | Outside encounters, buttons on the clock pass 10 minutes, 1 hour or 8 hours (right-click one to go back), and clicking the time lets you type a new one. |
 | **Clock: Treat Wounds waits** | You | On | Outside encounters the clock shows when a hurt party member can have their wounds treated again, from the system's Treat Wounds Immunity effect. |
 | **Dice tray** ↻ | Everyone | On | Quick dice buttons in the bottom right. |
@@ -87,7 +88,7 @@ The settings call the initiative tracker the *initiative ribbon*.
 | **Show the planned turn** | You | On | Show the planned steps in your dock, unless PF2e Combater's window already shows them. |
 | **Plan from the dock (PF2e Combater)** | Everyone | On | On its turn, pointing at a strike, spell, item or action shows a small + that adds it to the plan instead of using it. |
 | **Show + to plan** | You | On | Show the small + on your dock's buttons. |
-| **Auto-fill in the dock (PF2e Combater)** | Everyone | On | A button beside End turn plans the turn with PF2e Combater's Auto-fill, shows the next plan or clears it. PF2e Combater's own limits for players apply. |
+| **Auto-fill in the dock (PF2e Combater)** | Everyone | On | A button beside End turn plans the turn with PF2e Combater's Auto-fill, shows the next plan or clears it. PF2e Combater's own settings apply, also its Auto-fill at turn start and its limits for players. |
 | **Show Auto-fill** | You | On | Show the Auto-fill button in your dock, unless PF2e Combater's window already has it. |
 | **Delay and Ready in the dock (PF2e Combater)** | Everyone | On | A small arrow on End turn opens Delay and Ready. |
 | **Show Delay and Ready** | You | On | Show the arrow on End turn, unless PF2e Combater's window already has it. |

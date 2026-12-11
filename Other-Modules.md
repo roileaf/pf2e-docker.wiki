@@ -16,7 +16,8 @@ Use PF2e Combater 3.6.1 or newer. In 3.6.0, clicking a planned step can do nothi
 - A green dot marks what can be used on an enemy from where you stand. What can't is dimmed, and its hover text says why.
 - Your planned turn shows as steps beside **End turn**. Click a step to run or undo it, and right-click it for everything else.
 - The small **+** on a button adds it to the plan instead of using it.
-- **Auto-fill** plans the turn. Click it again for another plan.
+- **Auto-fill** plans the turn. The crossed arrows beside the plan show another one.
+- With PF2e Combater's own setting **Auto-fill at turn start** on, the plan is there by itself when your turn starts. Each person turns that on for themselves.
 - The arrow on **End turn** has Delay and Ready.
 
 ![Delay and Ready beside End turn](https://raw.githubusercontent.com/wiki/roileaf/pf2e-docker/images/delay-ready.png)

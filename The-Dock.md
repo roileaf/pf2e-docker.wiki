@@ -32,22 +32,49 @@ An eidolon shares its summoner's actions, reaction and attack penalty. Animal co
 
 ## The bar
 
-Ten slots hold strikes, spells, actions, items and macros. A slot shows its picture, its cost, and its bonus or the roll needed. Point at it for the name.
+Ten slots hold strikes, spells, actions, items, macros and almost anything else. A slot shows its picture, its cost, and its bonus or the roll needed. Point at it for the name.
 
-- **Fill it:** drag any dock button or macro onto a slot.
+- **Fill it:** drag something onto a slot. See [what can be a shortcut](#what-can-be-a-shortcut).
 - **Use it:** click the slot, or press its number, 1 to 0.
 - **Weapons:** a click rolls your next attack. Right-click to pick another attack.
-- **Clear it:** right-click a slot and choose **Remove from the bar**.
+- **Clear it:** right-click a slot and choose **Remove from the bar**, or drag it off.
 
 ![Right-click a weapon to pick another attack](https://raw.githubusercontent.com/wiki/roileaf/pf2e-docker/images/attack-menu.png)
 
 A slot you can't use now says why, such as "No focus points" or "Draw first".
 
+### Pages
+
+The bar has up to five pages of ten slots. The numbers beside it are the pages.
+
+![The second page of the bar, with conditions, effects, dock buttons and a journal](https://raw.githubusercontent.com/wiki/roileaf/pf2e-docker/images/bar-pages.png)
+
+- **Change the page:** click its number, turn the mouse wheel over the bar, or press Alt+1 to Alt+5.
+- **Start a page:** click the **+** under the numbers, or drop something on it.
+- **Put something on another page:** drop it on that page's number.
+
+### What can be a shortcut
+
+| Drag this | What a click does |
+| --- | --- |
+| A strike, spell, skill, action or item | Uses it |
+| Any other dock button, such as **End turn**, Rest or your target's card | The same as the button |
+| A condition | Adds or raises it. One without a value goes on and off |
+| An effect | Goes on and off |
+| A checkbox from the sheet, such as a stance or a damage option | Goes on and off |
+| A macro | Runs it |
+| A roll table | Rolls on it |
+| A scene | Shows it |
+| A playlist or sound | Plays or stops it |
+| A journal or anything else from a sheet, the sidebar or a compendium | Opens it |
+
+### The roll needed
+
 With a target, the roll needed is coloured by its odds: green for 11 or lower, amber for 12 to 16, red for 17 and up. The GM always sees it. Players see it only if the GM turns on **Dock: share the roll needed with players**.
 
 ## Your target
 
-The creature you target is beside **End turn**. Click its name to open its [[creature card|Around-the-Map]], with its distance, its defenses and what you can do with it. Click again to close it.
+The creature you target is beside **End turn**. Click its name to open its [[creature card|Around-the-Map]], with its distance, its defenses and what you can do with it. Click again to close it. Players also have a brain beside it: Recall Knowledge about that creature.
 
 ![The target's card, opened from the dock](https://raw.githubusercontent.com/wiki/roileaf/pf2e-docker/images/target-card.png)
 
@@ -75,9 +102,13 @@ Spells shows only for characters who cast, and Inventory only for creatures that
 
 ### Actions
 
-Your reactions aren't in this tab during a fight. They are always in view in the panel beside the bar, with the uses you have left.
+Your reactions aren't in this tab during a fight. They are always in view in the panel beside the bar, with the uses you have left. A creature without any has no such panel.
 
 ![The Actions tab](https://raw.githubusercontent.com/wiki/roileaf/pf2e-docker/images/actions.png)
+
+**Recall Knowledge** asks which creature it is about when you haven't targeted exactly one. **Something else** is for a symbol or a place, for example: one secret roll that only the GM sees.
+
+![The list of creatures for Recall Knowledge](https://raw.githubusercontent.com/wiki/roileaf/pf2e-docker/images/recall-list.png)
 
 ### Spells
 

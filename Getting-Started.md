@@ -29,6 +29,6 @@ While others act, the dock folds to one line with your hit points and reactions.
 
 ## Make it yours
 
-- Drag any button from a tab onto one of the ten slots of the bar.
+- Drag what you use most onto the bar: buttons, conditions, effects, macros or journals. It has up to five pages of ten slots.
 - Drag the handle on the dock's top edge to move the dock, and the grip beside it to resize it.
 - Choose **Colours** and the other options in [[Settings]].

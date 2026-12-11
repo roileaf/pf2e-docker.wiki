@@ -34,6 +34,10 @@ The world's date and time. Outside encounters it also shows when someone's wound
 
 ![The clock, as the GM sees it](https://raw.githubusercontent.com/wiki/roileaf/pf2e-docker/images/clock.png)
 
+To have it at the top of the chat log instead, set **Clock: where it is** to **Top of the chat log** in the [[Settings]]. While the sidebar is folded away, it goes back over the map.
+
+![The clock at the top of the chat log](https://raw.githubusercontent.com/wiki/roileaf/pf2e-docker/images/clock-chat.png)
+
 ## Dice tray
 
 Click a die to roll it. Shift+click adds it to a pool, and **Roll** rolls the pool.
