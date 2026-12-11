@@ -11,7 +11,7 @@ None of these are needed. PF2e Docker notices them by itself.
 
 ## PF2e Combater
 
-Use PF2e Combater 3.6.0 or newer.
+Use PF2e Combater 3.6.1 or newer. In 3.6.0, clicking a planned step can do nothing while several tokens are selected.
 
 - A green dot marks what can be used on an enemy from where you stand. What can't is dimmed, and its hover text says why.
 - Your planned turn shows as steps beside **End turn**. Click a step to run or undo it, and right-click it for everything else.

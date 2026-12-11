@@ -21,6 +21,7 @@ Change the keys in Foundry under **Configure Controls**, in the PF2e Docker sect
 | Weapon on the bar | Roll the next attack | Pick another attack, or remove it |
 | Other slot on the bar | Use it | Remove it |
 | Attack bonus in Strikes | Roll it | Choose the attack penalty |
+| Target beside End turn | Open or close its card | |
 | Condition | Raise it | Lower it |
 | **+** for conditions | Open the list | Add one for a set time |
 | Hero point | Set how many you have | Remove one |

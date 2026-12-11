@@ -12,7 +12,7 @@ Players read exact hit points only where they are allowed to. For others, a hurt
 
 ![A creature's card](https://raw.githubusercontent.com/wiki/roileaf/pf2e-docker/images/7-creature-card.png)
 
-Click a creature on the map, in the tracker or in the party frames. Its card shows its distance, its cover, its conditions and its defenses. Players see **?** for what their character hasn't learned.
+Click a creature on the map, in the tracker or in the party frames, or your target on the dock. Its card shows its distance, its cover, its conditions and its defenses. Players see **?** for what their character hasn't learned.
 
 From the card you can target the creature, use Recall Knowledge or ping it. For someone dying, it shows when they die and the recovery DC, with First Aid one click away.
 

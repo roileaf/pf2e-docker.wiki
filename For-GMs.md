@@ -6,6 +6,8 @@ The initiative tracker has what you need to run it: roll initiative for NPCs or 
 
 From a creature's card you can hide it from players in the tracker, mark it defeated, or show its name. Hiding it there leaves its token as it is.
 
+A crossed-out signature on a portrait in the tracker, and beside the name on the card, marks a creature whose name the players can't see.
+
 ## Secret checks for the party
 
 The party frames have buttons that roll a secret Perception, Stealth or other check for everyone at once. Only GMs see the results.

@@ -45,6 +45,12 @@ A slot you can't use now says why, such as "No focus points" or "Draw first".
 
 With a target, the roll needed is coloured by its odds: green for 11 or lower, amber for 12 to 16, red for 17 and up. The GM always sees it. Players see it only if the GM turns on **Dock: share the roll needed with players**.
 
+## Your target
+
+The creature you target is beside **End turn**. Click its name to open its [[creature card|Around-the-Map]], with its distance, its defenses and what you can do with it. Click again to close it.
+
+![The target's card, opened from the dock](https://raw.githubusercontent.com/wiki/roileaf/pf2e-docker/images/target-card.png)
+
 ## The info card
 
 Point at a strike, spell, action or item to read it without opening a sheet. The card opens beside the dock, so the map stays in view. Move the pointer onto the card to scroll it or use its links.
@@ -58,16 +64,18 @@ A tab closes once you use something from it. You can turn that off in [[Settings
 | Tab | What is in it |
 | --- | --- |
 | Strikes | Attacks, damage and critical damage, range, and drawing, gripping and reloading |
-| Actions | Your own actions, then the basic ones |
+| Actions | Your own actions, then the basic ones. For NPCs and familiars it is called Abilities |
 | Spells | Spells with the slots, focus points or uses left, and rituals |
 | Inventory | Everything you carry, by where it is |
 | Skills | Each skill with its actions |
 | Exploration | Exploration activities, outside encounters |
 | Macros | Your macro bar, all pages |
 
-Spells shows only for characters who cast.
+Spells shows only for characters who cast, and Inventory only for creatures that carry something.
 
 ### Actions
+
+Your reactions aren't in this tab during a fight. They are always in view in the panel beside the bar, with the uses you have left.
 
 ![The Actions tab](https://raw.githubusercontent.com/wiki/roileaf/pf2e-docker/images/actions.png)
 
