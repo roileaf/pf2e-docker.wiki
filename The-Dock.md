@@ -122,7 +122,7 @@ The actions are sorted by what they are for: hinder a foe, get around, stay unse
 
 ![The Skills tab in a fight, with every group showing](https://raw.githubusercontent.com/wiki/roileaf/pf2e-docker/images/2-dock-skills.png)
 
-- **Filter by group:** click a group's name at the bottom to see only that group. Click it again to see everything. Fights and exploring each remember it.
+- **Filter by group:** click a group's name in the row under the window to see only that group. Click it again to see everything. Fights and exploring each remember it.
 - **Filter by skill:** click a skill's name at the top to see only what it can do. Those actions then roll with that skill.
 - **Roll a skill:** click its number. The line under a skill is its rank. The **+** button has the skills that don't fit and the untrained ones, and the arrow puts the line of skills away.
 - **The number** on an action is your bonus, or the roll you need when your target's DC is known. Attacks after the first show their penalty.
