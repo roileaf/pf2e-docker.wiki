@@ -68,7 +68,7 @@ The settings call the initiative tracker the *initiative ribbon*.
 | --- | --- | --- | --- |
 | **Clock** ↻ | Everyone | On | The date and time in the top right, from the system's world clock. It shrinks to one line during an encounter. |
 | **Show the clock** | You | On | Hide the clock just for you. |
-| **Clock: where it is** | You | Beside the sidebar | At the top of the chat log it leaves the map free. While the sidebar is folded away it goes back beside it. |
+| **Clock: where it is** | You | Beside the sidebar | At the top of the chat log it leaves the map free. You can also drag the clock onto the chat log, and off it again. While the sidebar is folded away it goes back beside it. |
 | **Clock: change the time (GM)** | You | On | Outside encounters, buttons on the clock pass 10 minutes, 1 hour or 8 hours (right-click one to go back), and clicking the time lets you type a new one. |
 | **Clock: Treat Wounds waits** | You | On | Outside encounters the clock shows when a hurt party member can have their wounds treated again, from the system's Treat Wounds Immunity effect. |
 | **Dice tray** ↻ | Everyone | On | Quick dice buttons in the bottom right. |
