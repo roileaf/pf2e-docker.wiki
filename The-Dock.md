@@ -106,7 +106,7 @@ Your reactions aren't in this tab during a fight. They are always in view in the
 
 ![The Actions tab](https://raw.githubusercontent.com/wiki/roileaf/pf2e-docker/images/actions.png)
 
-**Recall Knowledge** asks which creature it is about when you haven't targeted exactly one. **Something else** is for a symbol or a place, for example: one secret roll that only the GM sees.
+**Recall Knowledge** asks which creature it is about when you haven't targeted exactly one. **Something else** is for a symbol or a place, for example: one secret roll that only the GM sees, unless PF2e's setting **Show Secret Checks** is on.
 
 ![The list of creatures for Recall Knowledge](https://raw.githubusercontent.com/wiki/roileaf/pf2e-docker/images/recall-list.png)
 

@@ -43,6 +43,12 @@ Click the time to set it. Type a time such as `14:30` or `2:30 pm` and press Ent
 - Names follow the PF2e system's own name visibility setting.
 - The roll needed against a target is yours alone, unless you turn on **Dock: share the roll needed with players**.
 
+## Secret rolls
+
+Pick checks that only you see the result of. Open **Choose secret rolls** in the module's settings and tick saves, Perception, skills or single actions. A skill covers its actions.
+
+This counts for what players roll from PF2e Docker, not from the character sheet. Checks the rules call secret are ticked already. To let players see those, turn on PF2e's own setting **Show Secret Checks**.
+
 ## Health states
 
 Choose the words players see instead of hit points, and the percentage each one starts at. Open **Edit health states** in the module's settings.
