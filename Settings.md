@@ -4,6 +4,8 @@ Settings for **everyone** are the GM's and apply to the whole world. Settings fo
 
 The settings call the initiative tracker the *initiative ribbon*.
 
+![PF2e Docker in Foundry's settings](https://raw.githubusercontent.com/wiki/roileaf/pf2e-docker/images/settings.png)
+
 ## The dock
 
 | Setting | For | Default | What it does |

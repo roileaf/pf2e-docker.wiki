@@ -14,7 +14,11 @@ Click the hit points to change them. Type what you would say:
 
 Pick a damage type to count weaknesses, resistances and immunities. While you are dying, the dock has your recovery check.
 
+![The box that opens when you click the hit points](https://raw.githubusercontent.com/wiki/roileaf/pf2e-docker/images/hit-points.png)
+
 ## Actions and the attack penalty
+
+![The dock on your turn](https://raw.githubusercontent.com/wiki/roileaf/pf2e-docker/images/your-turn.png)
 
 In an encounter, the dock counts your actions and your reaction:
 
@@ -34,6 +38,8 @@ Ten slots hold strikes, spells, actions, items and macros. A slot shows its pict
 - **Use it:** click the slot, or press its number, 1 to 0.
 - **Weapons:** a click rolls your next attack. Right-click to pick another attack.
 - **Clear it:** right-click a slot and choose **Remove from the bar**.
+
+![Right-click a weapon to pick another attack](https://raw.githubusercontent.com/wiki/roileaf/pf2e-docker/images/attack-menu.png)
 
 A slot you can't use now says why, such as "No focus points" or "Draw first".
 
@@ -61,6 +67,16 @@ A tab closes once you use something from it. You can turn that off in [[Settings
 
 Spells shows only for characters who cast.
 
+### Actions
+
+![The Actions tab](https://raw.githubusercontent.com/wiki/roileaf/pf2e-docker/images/actions.png)
+
+### Spells
+
+Click a spell to cast it. The diamonds are the slots you have left in that rank: click one to set how many remain, or right-click to spend one.
+
+![The Spells tab](https://raw.githubusercontent.com/wiki/roileaf/pf2e-docker/images/spells.png)
+
 ### Skills
 
 Click a skill to roll it, or one of its actions below it. A character's untrained skills come last and are dimmed. **Hide untrained skills** puts them away, and the dock remembers it.
@@ -73,6 +89,18 @@ Click an item to hold, wear, stow or drop it. Consumables are used with a click,
 
 ![The Inventory tab](https://raw.githubusercontent.com/wiki/roileaf/pf2e-docker/images/3-dock-inventory.png)
 
+### Exploration
+
+Outside encounters, pick what your character does while exploring. The activities are also in the dock's side panel. The bed beside your name is Rest for the Night.
+
+![The Exploration tab](https://raw.githubusercontent.com/wiki/roileaf/pf2e-docker/images/exploration.png)
+
+### Macros
+
+Click a macro to run it, and right-click to edit or remove it. Drag one onto the bar to keep it at hand.
+
+![The Macros tab](https://raw.githubusercontent.com/wiki/roileaf/pf2e-docker/images/macros.png)
+
 ## Conditions and effects
 
 They are in the row above the hit points, next to your reaction.
@@ -80,6 +108,8 @@ They are in the row above the hit points, next to your reaction.
 - **+** opens the list of conditions, with − and + beside each. Right-click **+** to add one for a set time.
 - Click a condition to raise it. Right-click or Shift+click to lower it.
 - Effects show the time they have left, such as 3r for three rounds. The last round is amber.
+
+![The list of conditions](https://raw.githubusercontent.com/wiki/roileaf/pf2e-docker/images/conditions.png)
 
 ## Find anything
 

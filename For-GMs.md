@@ -2,6 +2,8 @@
 
 The initiative tracker has what you need to run it: roll initiative for NPCs or everyone, begin, go to the next or previous turn and round, and end. It also shows how hard the encounter is and its XP.
 
+![The tracker with the GM's controls and menu](https://raw.githubusercontent.com/wiki/roileaf/pf2e-docker/images/gm-tracker.png)
+
 From a creature's card you can hide it from players in the tracker, mark it defeated, or show its name. Hiding it there leaves its token as it is.
 
 ## Secret checks for the party
@@ -10,9 +12,13 @@ The party frames have buttons that roll a secret Perception, Stealth or other ch
 
 Type a DC to see degrees of success, or click **Lvl** to pick a DC by level. The party's level is marked in the list.
 
+![Secret checks above the party frames, with the list of DCs by level](https://raw.githubusercontent.com/wiki/roileaf/pf2e-docker/images/gm-dc-by-level.png)
+
 ## Show an image to the players
 
 Select a creature, right-click its portrait on the dock and choose **Portrait** or **Token image**. Its name goes with it only if the players may know it.
+
+![The menu on the portrait](https://raw.githubusercontent.com/wiki/roileaf/pf2e-docker/images/gm-show-image.png)
 
 ## The clock
 

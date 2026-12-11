@@ -21,6 +21,8 @@ To update later, use **Update** beside the module in the Add-on Modules list.
 4. **Look for anything else** in the other tabs, or press **Ctrl+K** and type its name.
 5. **Click End turn.**
 
+![The dock on your turn, with three actions, a reaction and End turn](https://raw.githubusercontent.com/wiki/roileaf/pf2e-docker/images/your-turn.png)
+
 While others act, the dock folds to one line with your hit points and reactions. Click the arrow to open it in between.
 
 ![The dock folded to one line](https://raw.githubusercontent.com/wiki/roileaf/pf2e-docker/images/9-dock-folded.png)

@@ -19,4 +19,12 @@ Use PF2e Combater 3.6.0 or newer.
 - **Auto-fill** plans the turn. Click it again for another plan.
 - The arrow on **End turn** has Delay and Ready.
 
+![Delay and Ready beside End turn](https://raw.githubusercontent.com/wiki/roileaf/pf2e-docker/images/delay-ready.png)
+
 While the dock is on screen, the window PF2e Combater opens by itself each turn is put away. One you open yourself stays. To get the window back, turn off **Dock instead of Combater's window**.
+
+## Range Finder
+
+Point at a strike, spell or action to see its range on the map, with the distance to each creature.
+
+![A longbow's range on the map](https://raw.githubusercontent.com/wiki/roileaf/pf2e-docker/images/range-on-map.png)

@@ -20,6 +20,8 @@ From the card you can target the creature, use Recall Knowledge or ping it. For 
 
 Point at a token for a small tag with its distance, its health and one thing that helps, such as a condition or the roll that hits it.
 
+![The tag above a token](https://raw.githubusercontent.com/wiki/roileaf/pf2e-docker/images/hover-tag.png)
+
 ## Party frames
 
 ![The party frames](https://raw.githubusercontent.com/wiki/roileaf/pf2e-docker/images/8-party-frames.png)
@@ -30,6 +32,10 @@ Everyone's health, with their distance in a fight or their exploration activity 
 
 The world's date and time. Outside encounters it also shows when someone's wounds can be treated again. The GM can change the time from it: see [[For GMs|For-GMs]].
 
+![The clock, as the GM sees it](https://raw.githubusercontent.com/wiki/roileaf/pf2e-docker/images/clock.png)
+
 ## Dice tray
 
 Click a die to roll it. Shift+click adds it to a pool, and **Roll** rolls the pool.
+
+![The dice tray with a pool of dice](https://raw.githubusercontent.com/wiki/roileaf/pf2e-docker/images/dice-tray.png)
