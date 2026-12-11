@@ -1,0 +1,35 @@
+Drag the tracker, party frames, clock or dice tray to move them. Alt+double-click puts them back.
+
+## Initiative tracker
+
+![The initiative tracker](https://raw.githubusercontent.com/wiki/roileaf/pf2e-docker/images/6-initiative-tracker.png)
+
+Whoever acts now comes first, then everyone after them. A dashed line marks the next round. You see each creature's conditions, and the reactions of creatures you run.
+
+Players read exact hit points only where they are allowed to. For others, a hurt creature shows a word: Scratched, Hurt, Bloodied or Near death.
+
+## Creature card
+
+![A creature's card](https://raw.githubusercontent.com/wiki/roileaf/pf2e-docker/images/7-creature-card.png)
+
+Click a creature on the map, in the tracker or in the party frames. Its card shows its distance, its cover, its conditions and its defenses. Players see **?** for what their character hasn't learned.
+
+From the card you can target the creature, use Recall Knowledge or ping it. For someone dying, it shows when they die and the recovery DC, with First Aid one click away.
+
+## Hover tag
+
+Point at a token for a small tag with its distance, its health and one thing that helps, such as a condition or the roll that hits it.
+
+## Party frames
+
+![The party frames](https://raw.githubusercontent.com/wiki/roileaf/pf2e-docker/images/8-party-frames.png)
+
+Everyone's health, with their distance in a fight or their exploration activity outside one. By default the frames hide during encounters, because the tracker already shows the party. Turn off **Party frames: hide during encounters** to keep them.
+
+## Clock
+
+The world's date and time. Outside encounters it also shows when someone's wounds can be treated again. The GM can change the time from it: see [[For GMs|For-GMs]].
+
+## Dice tray
+
+Click a die to roll it. Shift+click adds it to a pool, and **Roll** rolls the pool.

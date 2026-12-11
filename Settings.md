@@ -1,0 +1,93 @@
+Open **Game Settings → Configure Settings → PF2e Docker**.
+
+Settings for **everyone** are the GM's and apply to the whole world. Settings for **you** change only your own screen. Those marked ↻ reload the page.
+
+The settings call the initiative tracker the *initiative ribbon*.
+
+## The dock
+
+| Setting | For | Default | What it does |
+| --- | --- | --- | --- |
+| **Dock** ↻ | Everyone | On | Show the dock at the bottom of the screen for everyone. Players can still hide it for themselves. |
+| **Show the dock** | You | On | Show the dock on this client when you select a token you own, or for your assigned character. |
+| **Dock size** | You | 1 (0.7 to 1.4) | Make the dock larger or smaller on this client. |
+| **Colours** | You | Slate (blue-grey) | The look of the dock, the tracker and everything else from this module, on this client. |
+| **Dock bar** | You | On | Ten slots in the middle of the dock, filled to start with. Drag any dock button or a macro onto a slot to change it, or a slot off the bar to clear it; number keys 1–0 use them. |
+| **Dock: Macros tab instead of Foundry's macro bar** | You | On | Your macros, all pages, are in a tab of the dock, and Foundry's macro bar is hidden while the dock is open. Turn this off to keep the bar under the dock instead. |
+| **Dock: leave the number keys to Foundry's macro bar** | You | On | While Foundry's macro bar is visible, keys 1–0 run its macros and the dock's slots work by clicking. Turn this off to use the keys for the dock's slots. |
+| **Dock: fold while others act** | You | On | In a fight, the dock shrinks to one line with hit points and reactions when it is not this creature's turn, and opens again on its turn. The arrow opens it in between. |
+| **Dock: close a tab after using something** | You | On | Strikes, Actions, Spells and the other tabs close once you use something from them. A roll you call off leaves the tab open. Turn this off to close tabs yourself. |
+| **Dock: names on the bar** | You | Off | Every slot shows its name, on a wider and taller dock. Off, slots show a picture with the cost and the roll needed, and the name on hover; a slot whose picture doesn't tell it apart keeps its name. |
+| **Dock: where the info card opens** | You | Beside the dock, on the side with more room | The card about the spell, action or item you point at. Beside the dock it leaves the map in view, with the ranges shown there. Move the pointer straight to the card to scroll it or use its links. |
+| **Dock: pictures only** | You | Off | The slots are pictures with nothing written on them: no names, costs or rolls. Those show on hover, and an amber dot marks a slot you can't use now. |
+| **Dock: share the roll needed with players** | Everyone | Off | With a target, the bar shows the d20 roll that succeeds, worked out from its AC and DCs. The GM always sees it; turn this on to show it to players too. |
+| **Dock: NPC stat grades** | Everyone | On | Grades an NPC's AC, HP, Perception, saves, skills and Strikes from Terrible to Extreme for its level, for the GM. Needs the module pf2e See Simple Scale Statistics. |
+| **Dock: quick damage and healing** | Everyone | On | Click the HP number in the dock to deal damage or heal, with a damage type for immunities, weaknesses and resistances. |
+| **Dock: show quick damage and healing** | You | On | Use it on this computer. |
+| **Dock: show NPC stat grades** | You | On | Show the grades on this computer. |
+| **Action tracker** | Everyone | On | During encounters, show action and reaction glyphs and the multiple attack penalty in the dock. Actions reset at the start of each creature's turn; slowed, stunned and quickened change how many there are. |
+| **Ranges on the dock** | Everyone | On | The dock shows how far strikes and spells reach and dims what is out of range of your targets. With Range Finder installed this includes feats, throws and skill actions. |
+| **Show ranges** | You | On | Show ranges on your dock's strikes, spells, actions and slots. |
+| **Spend actions automatically** | You | On | Using a strike, action, spell or item from the dock during an encounter spends its cost. Going past what the turn has shows a warning but is never blocked. On another creature's turn, uses take your reaction. |
+
+## Initiative tracker
+
+| Setting | For | Default | What it does |
+| --- | --- | --- | --- |
+| **Initiative ribbon: GM encounter tools** | Everyone | On | For the GM: encounter difficulty and XP in the ribbon, and buttons to hide a combatant, mark it defeated or show its name on its card. |
+| **Initiative ribbon: show GM encounter tools** | You | On | Show them on this computer. |
+| **Initiative ribbon** ↻ | Everyone | On | Turn order across the top of the screen during encounters. Players see health as a description for creatures they don't own. |
+| **Show the initiative ribbon** | You | On | Hide the initiative ribbon just for you. |
+| **Show turn controls once** | You | On | Action glyphs and End turn are always in the dock. The initiative ribbon shows them only while neither the dock nor PF2e Combater's window does. |
+
+## Creature card and hover tag
+
+| Setting | For | Default | What it does |
+| --- | --- | --- | --- |
+| **Token hover tag** ↻ | Everyone | On | Hovering a token shows a small tag with its distance, its health and one thing that helps: a condition, or the roll that hits it. Players only see what they may know. |
+| **Show the token hover tag** | You | On | Turn the hover tag off just for you. |
+| **Creature card** | Everyone | On | Clicking a creature on the map, in the initiative tracker or in the party frames opens a card with its distance, defenses and things to do with it. Players only see what they have learned. |
+| **Show the creature card** | You | On | Turn the card off just for you; clicks then only show and select tokens. |
+
+## Party frames
+
+| Setting | For | Default | What it does |
+| --- | --- | --- | --- |
+| **Party frames: GM checks** | Everyone | On | For the GM: each member's AC, Perception, Stealth and Will, and buttons that roll a secret check for the whole party. |
+| **Party frames: show GM checks** | You | On | Show them on this computer. |
+| **Party frames** ↻ | Everyone | On | Each party member's HP and conditions in the top left. |
+| **Show party frames** | You | On | Hide the party frames just for you. |
+| **Party frames: one line each** | You | On | Name and health only; AC, Perception, Stealth and Will show on hover. |
+| **Party frames: hide during encounters** | You | On | The initiative ribbon already shows the party while an encounter runs. The GM keeps the group check buttons. |
+
+## Clock and dice tray
+
+| Setting | For | Default | What it does |
+| --- | --- | --- | --- |
+| **Clock** ↻ | Everyone | On | The date and time in the top right, from the system's world clock. It shrinks to one line during an encounter. |
+| **Show the clock** | You | On | Hide the clock just for you. |
+| **Clock: change the time (GM)** | You | On | Outside encounters, buttons on the clock pass 10 minutes, 1 hour or 8 hours (right-click one to go back), and clicking the time lets you type a new one. |
+| **Clock: Treat Wounds waits** | You | On | Outside encounters the clock shows when a hurt party member can have their wounds treated again, from the system's Treat Wounds Immunity effect. |
+| **Dice tray** ↻ | Everyone | On | Quick dice buttons in the bottom right. |
+| **Show the dice tray** | You | On | Hide the dice tray just for you. |
+
+## With other modules
+
+| Setting | For | Default | What it does |
+| --- | --- | --- | --- |
+| **Share actions with PF2e Combater** | Everyone | On | While PF2e Combater tracks a turn, the dock shows and changes its count of actions, reactions and attacks instead of keeping its own. Does nothing without PF2e Combater. |
+| **Dock instead of Combater's window** | You | On | While the dock is on screen, the window PF2e Combater opens by itself each turn is put away. One you open yourself stays. |
+| **Mark what works (PF2e Combater)** | Everyone | On | On its turn, the dock marks which strikes, spells and actions work from where the creature stands: a green dot when one can be used on an enemy, dimmed when it can't. Hover for the reason. Players see only what PF2e Combater lets them know. |
+| **Show what works** | You | On | Show PF2e Combater's marks on your dock's buttons. |
+| **Range on the map (Range Finder)** | Everyone | On | Resting the pointer on a strike, spell, action or slot shows its range on the map. Does nothing without Range Finder. |
+| **Show the range on the map** | You | On | Show the range on your map while you hover the dock. |
+| **Planned turn in the dock (PF2e Combater)** | Everyone | On | The turn planned in PF2e Combater shows as steps beside End turn. Hover a step to see its target, path or area, click to run or undo it, right-click for everything else. |
+| **Show the planned turn** | You | On | Show the planned steps in your dock, unless PF2e Combater's window already shows them. |
+| **Plan from the dock (PF2e Combater)** | Everyone | On | On its turn, pointing at a strike, spell, item or action shows a small + that adds it to the plan instead of using it. |
+| **Show + to plan** | You | On | Show the small + on your dock's buttons. |
+| **Auto-fill in the dock (PF2e Combater)** | Everyone | On | A button beside End turn plans the turn with PF2e Combater's Auto-fill, shows the next plan or clears it. PF2e Combater's own limits for players apply. |
+| **Show Auto-fill** | You | On | Show the Auto-fill button in your dock, unless PF2e Combater's window already has it. |
+| **Delay and Ready in the dock (PF2e Combater)** | Everyone | On | A small arrow on End turn opens Delay and Ready. |
+| **Show Delay and Ready** | You | On | Show the arrow on End turn, unless PF2e Combater's window already has it. |
+| **Known intel on the hover card (PF2e Combater)** | Everyone | On | A player hovering a creature sees the weaknesses, resistances, immunities, saves and senses their character has learned. |
+| **Show known intel** | You | On | Show what your character knows on the token hover card. |
