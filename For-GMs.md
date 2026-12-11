@@ -33,6 +33,17 @@ Click the time to set it. Type a time such as `14:30` or `2:30 pm` and press Ent
 - Names follow the PF2e system's own name visibility setting.
 - The roll needed against a target is yours alone, unless you turn on **Dock: share the roll needed with players**.
 
+## Health states
+
+Choose the words players see instead of hit points, and the percentage each one starts at. Open **Edit health states** in the module's settings.
+
+![The window for health states](https://raw.githubusercontent.com/wiki/roileaf/pf2e-docker/images/health-states.png)
+
+- The dot is the colour players see. It follows the percentage.
+- **Add a state** and the bin change how many there are.
+- A creature with hit points left never shows the state for 0 hit points.
+- **Use the defaults** brings the usual words back.
+
 ## Turning parts off
 
 Every part has a setting that turns it off for the whole world. See [[Settings]].

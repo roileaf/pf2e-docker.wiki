@@ -6,7 +6,7 @@ Drag the tracker, party frames, clock or dice tray to move them. Alt+double-clic
 
 Whoever acts now comes first, then everyone after them. A dashed line marks the next round. You see each creature's conditions, and the reactions of creatures you run.
 
-Players read exact hit points only where they are allowed to. For others, a hurt creature shows a word: Scratched, Hurt, Bloodied or Near death.
+Players read exact hit points only where they are allowed to. For others, a hurt creature shows a word: Scratched, Hurt, Bloodied or Near death. The GM can change these words: see [[For GMs|For-GMs]].
 
 ## Creature card
 
