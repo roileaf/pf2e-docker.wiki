@@ -11,12 +11,14 @@ None of these are needed. PF2e Docker notices them by itself.
 
 ## PF2e Combater
 
-Use PF2e Combater 3.6.1 or newer. In 3.6.0, clicking a planned step can do nothing while several tokens are selected.
+Use PF2e Combater 3.7.0 or newer. The arrows in a step's menu and the tactic need it. In 3.6.0, clicking a planned step can do nothing while several tokens are selected.
 
 - A green dot marks what can be used on an enemy from where you stand. What can't is dimmed, and its hover text says why.
 - Your planned turn shows as steps beside **End turn**. Click a step to run or undo it, and right-click it for everything else.
+- Where Combater recommends several spots for an area or a Stride, the right-click menu has arrows. The menu stays open while you step through them, and the map shows each one.
 - The small **+** on a button adds it to the plan instead of using it.
 - **Auto-fill** plans the turn. The crossed arrows beside the plan show another one.
+- The knight beside **Auto-fill** is the creature's tactic, such as Boss, Brute or Healer. Click it to change how Auto-fill plans. Beside a long plan only the knight shows.
 - With PF2e Combater's own setting **Auto-fill at turn start** on, the plan is there by itself when your turn starts. Each person turns that on for themselves.
 - The arrow on **End turn** has Delay and Ready.
 
