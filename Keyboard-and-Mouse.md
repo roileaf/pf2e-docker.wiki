@@ -6,6 +6,7 @@
 | Alt+1 to Alt+5 | Show that page of the bar |
 | Shift+1 to Shift+4 | Use that button in the dock's side panel, such as a reaction |
 | Ctrl+K | Search |
+| Alt+L (GM) | Make the dock button you point at glow for the players |
 | Alt+D | Go to the dock. Again: the tracker, then the party frames |
 | Tab, Enter or Space | Move between buttons and click, once you are in a panel |
 | Arrow keys | Move in lists and menus |

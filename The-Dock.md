@@ -94,7 +94,7 @@ A tab closes once you use something from it. You can turn that off in [[Settings
 | Actions | Your own actions, then the basic ones. For NPCs and familiars it is called Abilities |
 | Spells | Spells with the slots, focus points or uses left, and rituals |
 | Inventory | Everything you carry, by where it is |
-| Skills | Each skill with its actions |
+| Skills | What you can do with your skills, sorted by purpose, and the skills themselves |
 | Exploration | Exploration activities, outside encounters |
 | Macros | Your macro bar, all pages |
 
@@ -118,9 +118,18 @@ Click a spell to cast it. The diamonds are the slots you have left in that rank:
 
 ### Skills
 
-Click a skill to roll it, or one of its actions below it. A character's untrained skills come last and are dimmed. **Hide untrained skills** puts them away, and the dock remembers it.
+The actions are sorted by what they are for: hinder a foe, get around, stay unseen, find out, talk, and heal and live. Click a group's name to see its actions, and click an action to roll it. Fights and exploring each remember which group you had open. **All skills** has the skills themselves, with Perception.
 
-![The Skills tab](https://raw.githubusercontent.com/wiki/roileaf/pf2e-docker/images/2-dock-skills.png)
+![The Skills tab with Hinder a foe open, on a second attack](https://raw.githubusercontent.com/wiki/roileaf/pf2e-docker/images/2-dock-skills.png)
+
+- **The number** is your bonus, or the roll you need when your target's DC is known. Attacks after the first show their penalty.
+- **Show more** has what a fight seldom needs, what you hid, and what you are untrained in. Feint and Create a Diversion always show.
+- **Right-click** an action to pick another attack penalty or another skill for it, or to hide it.
+- **Drag** an action to move it within its group, onto another group's name, or onto the bar. Each character keeps their own order. **Put everything back** undoes your changes.
+
+**Skills tab: order** in the [[Settings]] sorts each group from A to Z.
+
+If the GM shows you a button, it glows. If it's in another tab or group, that glows first. Click what glows until you get there.
 
 ### Inventory
 

@@ -16,6 +16,14 @@ Type a DC to see degrees of success, or click **Lvl** to pick a DC by level. The
 
 ![Secret checks above the party frames, with the list of DCs by level](https://raw.githubusercontent.com/wiki/roileaf/pf2e-docker/images/gm-dc-by-level.png)
 
+## Show the players a button
+
+When someone can't find a button, point at it on your dock and press **Alt+L**. It glows on every player's dock. If it's in another tab or group there, that glows first, so they learn the way.
+
+![A player's dock: Trip is in another group, so that group glows](https://raw.githubusercontent.com/wiki/roileaf/pf2e-docker/images/gm-show-button.png)
+
+Press Alt+L on the same button to stop. The button needs to be on your dock too, so select a character who has it. Players can turn the glow off with **Glow when the GM shows you a button**. Assistant GMs can show buttons as well.
+
 ## Show an image to the players
 
 Select a creature, right-click its portrait on the dock and choose **Portrait** or **Token image**. Its name goes with it only if the players may know it.
