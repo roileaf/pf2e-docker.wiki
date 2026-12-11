@@ -118,18 +118,21 @@ Click a spell to cast it. The diamonds are the slots you have left in that rank:
 
 ### Skills
 
-The actions are sorted by what they are for: hinder a foe, get around, stay unseen, find out, talk, and heal and live. Click a group's name to see its actions, and click an action to roll it. Fights and exploring each remember which group you had open. **All skills** has the skills themselves, with Perception.
+The actions are sorted by what they are for: hinder a foe, get around, stay unseen, find out, talk, and heal and live. Each group has its own colour. Click an action to roll it.
 
-![The Skills tab with Hinder a foe open, on a second attack](https://raw.githubusercontent.com/wiki/roileaf/pf2e-docker/images/2-dock-skills.png)
+![The Skills tab in a fight, with every group showing](https://raw.githubusercontent.com/wiki/roileaf/pf2e-docker/images/2-dock-skills.png)
 
-- **The number** is your bonus, or the roll you need when your target's DC is known. Attacks after the first show their penalty.
+- **Filter by group:** click a group's name at the bottom to see only that group. Click it again to see everything. Fights and exploring each remember it.
+- **Filter by skill:** click a skill's name at the top to see only what it can do. Those actions then roll with that skill.
+- **Roll a skill:** click its number. The line under a skill is its rank. The **+** button has the skills that don't fit and the untrained ones, and the arrow puts the line of skills away.
+- **The number** on an action is your bonus, or the roll you need when your target's DC is known. Attacks after the first show their penalty.
 - **Show more** has what a fight seldom needs, what you hid, and what you are untrained in. Feint and Create a Diversion always show.
 - **Right-click** an action to pick another attack penalty or another skill for it, or to hide it.
 - **Drag** an action to move it within its group, onto another group's name, or onto the bar. Each character keeps their own order. **Put everything back** undoes your changes.
 
 **Skills tab: order** in the [[Settings]] sorts each group from A to Z.
 
-If the GM shows you a button, it glows. If it's in another tab or group, that glows first. Click what glows until you get there.
+If the GM shows you a button, it glows. If it's in another tab, or a filter hides it, what leads there glows first. Click what glows until you get there.
 
 ### Inventory
 
