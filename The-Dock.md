@@ -51,7 +51,9 @@ Exploring, combat and downtime each have their own bar, with five pages each. Th
 
 The rest of the dock follows the bar on screen. With the combat or downtime bar up while you explore, the panel beside the bar shows your reactions instead of **Exploring as**, and the Exploration tab is hidden. The compass brings both back.
 
-By default the bar follows the moment: a fight brings up the combat bar, and its end the exploring one. Downtime comes up while the GM has it on. To change bars only by hand, turn off **Dock: bar follows the mode**.
+By default the bar follows the moment: a fight brings up the combat bar, and its end the exploring one. Downtime comes up while the GM has it on. To change bars only by hand, turn off **Dock: bar follows the mode**. In a fight the bar is always the combat one: the other tabs are greyed out until it ends.
+
+When it is time to roll initiative, the panel beside the bar offers Perception, Stealth and **Other skill…** for the rest. If your sheet rolls initiative with another skill, that one comes first.
 
 A mode you have never changed starts as a copy of the exploring bar. Once you change the exploring bar, the other modes keep what they showed, so something you add while exploring doesn't turn up in a fight.
 

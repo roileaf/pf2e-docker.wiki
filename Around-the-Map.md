@@ -6,6 +6,8 @@ Drag the tracker, party frames, clock or dice tray to move them. Alt+double-clic
 
 Whoever acts now comes first, then everyone after them. A dashed line marks the next round. You see each creature's conditions, and the reactions of creatures you run.
 
+Each player can change how the tracker looks on their own screen, in the settings: token images or portraits, a see-through background (at 0 the names get a shadow to read on the map), whose turn it is highlighted, larger or both, and, for the GM, the turn buttons in a row or a column. See [[Settings]].
+
 Players read exact hit points only where they are allowed to. For others, a hurt creature shows a word: Scratched, Hurt, Bloodied or Near death. The GM can change these words: see [[For GMs|For-GMs]].
 
 ## Creature card

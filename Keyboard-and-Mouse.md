@@ -30,13 +30,31 @@ Change the keys in Foundry under **Configure Controls**, in the PF2e Docker sect
 | **+** for conditions | Open the list | Add one for a set time |
 | Hero point | Set how many you have | Remove one |
 | Spell slots | Set how many are left | Spend one |
+| Prepared spell | Cast it | Mark it expended, or ready again |
+| Ammunition on a weapon | Choose what to shoot | Unload it |
+| Speed | Switch movement type | |
 | Consumable in Inventory | Use it | Move it |
+| Macro | Run it | Edit or remove it. Drag to reorder, or onto a slot |
 | Portrait | Open the sheet | Show its image to the players (GM) |
 | Party member in the GM's empty dock | Select their token and pan to it | |
 | Hero point button on the party strip (GM) | A hero point for everyone | Take one back from everyone |
 | Health state swatch (GM, settings) | Open its colours | |
 
 Shift+click a spell, action or item to open its sheet.
+
+Drag the dock's handle to move it, and its corner grip sideways to resize it. Double-click either to put it back. The tracker, party frames and clock resize from their corner the same way.
+
+## Clock and dice
+
+| Where | Click | Right-click |
+| --- | --- | --- |
+| Time (GM) | Type a time and press Enter | |
+| Time step button (GM) | Pass that much time | Go back that much |
+| Weather (GM) | Change the weather | |
+| Date | Open the world clock | |
+| Die in the tray | Roll it | |
+
+Shift+click a die to add it to a pool, then roll the pool together.
 
 ## Clicks in the tracker and party frames
 
