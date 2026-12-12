@@ -10,11 +10,21 @@ If you turned off **Dock: Macros tab instead of Foundry's macro bar**, the numbe
 
 ## Where did Foundry's macro bar go?
 
-Your macros are in the dock's **Macros** tab, all pages. To keep Foundry's bar, turn off **Dock: Macros tab instead of Foundry's macro bar**.
+Your macros are in the dock's **Macros** tab, all pages. To keep Foundry's bar, turn off **Dock: Macros tab instead of Foundry's macro bar**. If it never shows, even with the dock closed, check **Hide Foundry's macro bar**.
 
 ## The party frames are gone in a fight
 
 That is the default, because the tracker shows the party. Turn off **Party frames: hide during encounters**.
+
+For the GM, the frames also step aside while the empty dock shows the party. Select a token to bring them back.
+
+## The bar changed by itself
+
+Each mode has its own bar, and by default the bar follows the moment: a fight shows the combat bar. The tabs on the dock's top edge show which one is on screen. To change bars only by hand, turn off **Dock: bar follows the mode**.
+
+## Something I added while exploring shows in combat too
+
+Before 1.3.5, a mode you had never changed showed the exploring bar. Right-click the slot in the combat bar and remove it. From then on, combat has its own bar.
 
 ## I don't see the roll needed
 

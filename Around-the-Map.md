@@ -28,9 +28,17 @@ Point at a token for a small tag with its distance, its health and one thing tha
 
 Everyone's health, with their distance in a fight or their exploration activity outside one. By default the frames hide during encounters, because the tracker already shows the party. Turn off **Party frames: hide during encounters** to keep them.
 
+Frames moved to the lower half of the screen grow upward, with the first member at the bottom.
+
+**Party frames: beside the dock** pins them to the dock's left edge, at the dock's size. When the dock is in the bottom-left corner, they go to its right, or on top of it if there's no room before the sidebar. They can't be dragged while pinned.
+
+For the GM, the frames step aside while the empty dock shows the party: see [[For GMs|For-GMs]].
+
 ## Clock
 
-The world's date and time. Outside encounters it also shows when someone's wounds can be treated again. The GM can change the time from it: see [[For GMs|For-GMs]].
+The world's date and time. Outside encounters it also shows when someone's wounds can be treated again. The GM can change the time and start downtime from it: see [[For GMs|For-GMs]].
+
+With Calendaria on, the clock shows Calendaria's date, sunrise and sunset, and a daylight bar. Tags show the weather and temperature, the season, the moon phase and today's festival. Up to three of today's notes are listed: click one to open it. Click the clock to open Calendaria's calendar. With Calendaria's **sync clock with pause** on, a green edge means time is running and an amber edge means it is paused.
 
 ![The clock, as the GM sees it](https://raw.githubusercontent.com/wiki/roileaf/pf2e-docker/images/clock.png)
 

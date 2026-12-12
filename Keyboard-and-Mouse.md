@@ -22,7 +22,8 @@ Change the keys in Foundry under **Configure Controls**, in the PF2e Docker sect
 | Hit points | Damage, heal or set | |
 | Weapon on the bar | Roll the next attack | Pick another attack, or remove it |
 | Other slot on the bar | Use it | Remove it |
-| Number beside the bar | Show that page | |
+| Page button beside the bar | Next page | The page before |
+| Mode tab on the top edge | Show that mode's bar | |
 | Attack bonus in Strikes | Roll it | Choose the attack penalty |
 | Target beside End turn | Open or close its card | |
 | Condition | Raise it | Lower it |
@@ -31,6 +32,9 @@ Change the keys in Foundry under **Configure Controls**, in the PF2e Docker sect
 | Spell slots | Set how many are left | Spend one |
 | Consumable in Inventory | Use it | Move it |
 | Portrait | Open the sheet | Show its image to the players (GM) |
+| Party member in the GM's empty dock | Select their token and pan to it | |
+| Hero point button on the party strip (GM) | A hero point for everyone | Take one back from everyone |
+| Health state swatch (GM, settings) | Open its colours | |
 
 Shift+click a spell, action or item to open its sheet.
 

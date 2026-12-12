@@ -8,13 +8,42 @@ From a creature's card you can hide it from players in the tracker, mark it defe
 
 A crossed-out signature on a portrait in the tracker, and beside the name on the card, marks a creature whose name the players can't see.
 
-## Secret checks for the party
+## The party on your dock
 
-The party frames have buttons that roll a secret Perception, Stealth or other check for everyone at once. Only GMs see the results.
+With no token selected, your dock shows the party. Each member has their portrait with a health ring, their first name and their hit points. Click one to select their token and pan to it. A member who isn't on this scene is dimmed: click them to show them on the dock until you select a token.
 
-Type a DC to see degrees of success, or click **Lvl** to pick a DC by level. The party's level is marked in the list.
+While your dock shows the party, the party frames step aside. They come back when you select a token.
+
+## The party strip
+
+Under **Select a token, or pick** is the party strip. With a token selected, the strip is on the party frames instead. The crossed-out eye is a reminder that its checks are secret: only GMs see the results.
+
+| Button | What it does |
+| --- | --- |
+| **Perception**, **Stealth** | Rolls that check for everyone at once |
+| **⋯** | Any other check: a save, a skill or a lore |
+| **DC** | Type a DC to see each degree of success |
+| **Lvl** | Picks a DC by level, with the party's level marked |
+| Hand | Gives everyone a hero point. Right-click takes one back |
+| Bed | Rest for the Night for the whole party. PF2e asks first |
+| **XP** | Opens the XP award. With milestones it says **Level up** |
+
+The results of a party check go to you alone, in PF2e's own colours for each degree of success.
 
 ![Secret checks above the party frames, with the list of DCs by level](https://raw.githubusercontent.com/wiki/roileaf/pf2e-docker/images/gm-dc-by-level.png)
+
+## Awarding XP
+
+**XP** on the party strip opens the award.
+
+- **Presets:** PF2e's own amounts, in two rows. Encounters: Trivial 40, Low 60, Moderate 80, Severe 120, Extreme 160. Accomplishments: Minor 10, Moderate 30, Major 80.
+- **Everyone:** one amount for the whole party. Each member also has their own box, to give someone more or nothing.
+- Each row shows the member's new total. Someone who reaches a level gets a green **Level** tag.
+- **Award** gives it out. Enter does the same, and Esc closes the award.
+
+With **Party: levelling** set to milestones, the button says **Level up**. Tick who goes up and click **Level up**. Nobody goes past level 20.
+
+To have the award open by itself when a fight ends, turn on **Party: award XP when a fight ends**. It opens filled with what the encounter was worth.
 
 ## Show the players a button
 
@@ -32,9 +61,13 @@ Select a creature, right-click its portrait on the dock and choose **Portrait** 
 
 ## The clock
 
-Outside encounters, the clock has buttons that pass 10 minutes, 1 hour or 8 hours. Right-click one to go back.
+Outside encounters, the clock has buttons that pass 10 minutes, 1 hour, 8 hours or 1 day. Right-click one to go back.
 
 Click the time to set it. Type a time such as `14:30` or `2:30 pm` and press Enter. It goes forward to the next such time.
+
+### Downtime
+
+Click the mug tag on the clock to start downtime, and again to end it. The tag is green while it's on. During downtime, everyone's dock shows its downtime bar.
 
 ## What players can see
 
@@ -55,10 +88,15 @@ Choose the words players see instead of hit points, and the percentage each one 
 
 ![The window for health states](https://raw.githubusercontent.com/wiki/roileaf/pf2e-docker/images/health-states.png)
 
-- The dot is the colour players see. It follows the percentage.
 - **Add a state** and the bin change how many there are.
 - A creature with hit points left never shows the state for 0 hit points.
-- **Use the defaults** brings the usual words back.
+- **Use the defaults** brings the usual words and colours back.
+
+### Colours
+
+Each state has a colour, shown on the ring around a portrait and on the state's word. By default, full health is deep green, the 1% state deep red and the state for 0 hit points near-black. The states in between follow the ring: green, amber or red.
+
+Click a state's swatch to change its colour. Pick one of six presets, choose any colour with the colour picker, or type a hex code such as `#8f1d1d`. **Usual** puts back that state's usual colour. Words in a dark colour are drawn a shade lighter, so they stay readable.
 
 ## Turning parts off
 

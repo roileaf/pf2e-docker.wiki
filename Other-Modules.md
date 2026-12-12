@@ -8,6 +8,7 @@ None of these are needed. PF2e Docker notices them by itself.
 | Range Finder | Ranges on the map while you point at a strike, spell or action |
 | PF2e Dailies | Daily preparations from the dock |
 | PF2e See Simple Scale Statistics | Grades an NPC's numbers from Terrible to Extreme, for the GM |
+| Calendaria | Its date, weather, season, moon, festivals and notes on the clock |
 
 ## PF2e Combater
 
@@ -26,8 +27,14 @@ Use PF2e Combater 3.7.0 or newer. The arrows in a step's menu and the tactic nee
 
 While the dock is on screen, the window PF2e Combater opens by itself each turn is put away. One you open yourself stays. To get the window back, turn off **Dock instead of Combater's window**.
 
+## Calendaria
+
+With Calendaria on, the clock shows Calendaria's date and year, sunrise and sunset, and a daylight bar that follows them. Tags show the weather and temperature, the season, the moon phase and today's festival. Up to three of today's notes are listed: click one to open it. A click on the clock opens Calendaria's calendar, and the GM's click on the weather tag opens its weather picker. In a fight the clock stays one line, with the temperature and how many notes the day has.
+
+With Calendaria's **sync clock with pause** on, the clock shows whether time is running: a green edge and a live dot while it runs, an amber edge and a pause mark while it is stopped.
+
 ## Range Finder
 
-Point at a strike, spell or action to see its range on the map, with the distance to each creature.
+Point at a strike, spell or action to see its range on the map, with the distance to each creature. Range Finder also works out ranges from feats, throws and skill actions for the dock.
 
 ![A longbow's range on the map](https://raw.githubusercontent.com/wiki/roileaf/pf2e-docker/images/range-on-map.png)

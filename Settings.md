@@ -13,8 +13,13 @@ The settings call the initiative tracker the *initiative ribbon*.
 | **Dock** ↻ | Everyone | On | Show the dock at the bottom of the screen for everyone. Players can still hide it for themselves. |
 | **Show the dock** | You | On | Show the dock on this client when you select a token you own, or for your assigned character. |
 | **Dock size** | You | 1 (0.7 to 1.4) | Make the dock larger or smaller on this client. |
+| **Dock: where it sits** | You | Bottom middle | In the middle of the bottom edge, or in the bottom-left corner, with the players list moved up above it. |
+| **Dock: stay open without a token** | You | Off | Keep the dock on screen when no token is selected, with your macros in it. Handy for a GM who has no creature of their own. |
 | **Colours** | You | Slate (blue-grey) | The look of the dock, the tracker and everything else from this module, on this client. |
 | **Dock bar** | You | On | Ten slots in the middle of the dock, filled to start with, and up to five pages of them. Drag anything onto a slot: a dock button, a macro, or something from a sheet, the sidebar or a compendium. Drag a slot off the bar to clear it. Number keys 1–0 use the slots, Alt+1–5 or the mouse wheel change the page. |
+| **Dock: bar follows the mode** | You | On | Exploring, combat and downtime each have a bar of their own, five pages each. With this on, the bar changes to the mode's own when a fight starts or ends, or the GM starts downtime. With it off, it changes only when you click a mode tab on the dock's top edge. |
+| **Hide Foundry's macro bar** | You | Off | Never show Foundry's macro bar, even with the dock closed. Your macros stay in the dock's Macros tab. |
+| **Open the sidebar on load** | You | Off | Foundry's sidebar opens on the chat when the game loads, for you only. |
 | **Dock: Macros tab instead of Foundry's macro bar** | You | On | Your macros, all pages, are in a tab of the dock, and Foundry's macro bar is hidden while the dock is open. Turn this off to keep the bar under the dock instead. |
 | **Dock: leave the number keys to Foundry's macro bar** | You | On | While Foundry's macro bar is visible, keys 1–0 run its macros and the dock's slots work by clicking. Turn this off to use the keys for the dock's slots. |
 | **Dock: fold while others act** | You | On | In a fight, the dock shrinks to one line with hit points and reactions when it is not this creature's turn, and opens again on its turn. The arrow opens it in between. |
@@ -57,11 +62,14 @@ The settings call the initiative tracker the *initiative ribbon*.
 
 | Setting | For | Default | What it does |
 | --- | --- | --- | --- |
-| **Party frames: GM checks** | Everyone | On | For the GM: each member's AC, Perception, Stealth and Will, and buttons that roll a secret check for the whole party. |
+| **Party frames: GM checks** | Everyone | On | For the GM: each member's AC, Perception, Stealth and Will, and the party strip: secret checks for the whole party, a DC, hero points, Rest for the Night and the XP award. |
+| **Party: levelling** | Everyone | Experience points | The party strip awards experience points, or, with milestones, takes members up a level. |
+| **Party: award XP when a fight ends** | You | Off | For the GM: the XP award opens when an encounter ends, filled with what it was worth. |
 | **Party frames: show GM checks** | You | On | Show them on this computer. |
 | **Party frames** ↻ | Everyone | On | Each party member's HP and conditions in the top left. |
 | **Show party frames** | You | On | Hide the party frames just for you. |
 | **Party frames: one line each** | You | On | Name and health only; AC, Perception, Stealth and Will show on hover. |
+| **Party frames: beside the dock** | You | Off | Pinned to the dock's left edge, or to its right when the dock is in the corner; on top of it if there's no room on either side. They move and scale with it. |
 | **Party frames: hide during encounters** | You | On | The initiative ribbon already shows the party while an encounter runs. The GM keeps the group check buttons. |
 
 ## Clock and dice tray
@@ -71,7 +79,7 @@ The settings call the initiative tracker the *initiative ribbon*.
 | **Clock** ↻ | Everyone | On | The date and time in the top right, from the system's world clock. It shrinks to one line during an encounter. |
 | **Show the clock** | You | On | Hide the clock just for you. |
 | **Clock: where it is** | You | Beside the sidebar | At the top of the chat log it leaves the map free. You can also drag the clock onto the chat log, and off it again. While the sidebar is folded away it goes back beside it. |
-| **Clock: change the time (GM)** | You | On | Outside encounters, buttons on the clock pass 10 minutes, 1 hour or 8 hours (right-click one to go back), and clicking the time lets you type a new one. |
+| **Clock: change the time (GM)** | You | On | Outside encounters, buttons on the clock pass 10 minutes, 1 hour, 8 hours or 1 day (right-click one to go back), and clicking the time lets you type a new one. |
 | **Clock: Treat Wounds waits** | You | On | Outside encounters the clock shows when a hurt party member can have their wounds treated again, from the system's Treat Wounds Immunity effect. |
 | **Dice tray** ↻ | Everyone | On | Quick dice buttons in the bottom right. |
 | **Show the dice tray** | You | On | Hide the dice tray just for you. |

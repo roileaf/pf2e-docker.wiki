@@ -43,15 +43,25 @@ Ten slots hold strikes, spells, actions, items, macros and almost anything else.
 
 A slot you can't use now says why, such as "No focus points" or "Draw first".
 
+A strike's slot has a small mark for what it is: a sword for melee, a bow for ranged, a throwing mark for thrown. A count shows the ammunition or thrown weapons left. An ability with limited uses shows the uses left in its corner. Long names break at a syllable.
+
+### A bar for each mode
+
+Exploring, combat and downtime each have their own bar, with five pages each. The tabs on the dock's top edge, a compass, crossed swords and a mug, show which one is on screen. Click a tab to see or arrange that mode's bar ahead of time.
+
+By default the bar follows the moment: a fight brings up the combat bar, and its end the exploring one. Downtime comes up while the GM has it on. To change bars only by hand, turn off **Dock: bar follows the mode**.
+
+A mode you have never changed starts as a copy of the exploring bar. Once you change the exploring bar, the other modes keep what they showed, so something you add while exploring doesn't turn up in a fight.
+
 ### Pages
 
-The bar has up to five pages of ten slots. The numbers beside it are the pages.
+The bar has up to five pages of ten slots. The page button beside it shows the page you're on, with arrows above and below.
 
 ![The second page of the bar, with conditions, effects, dock buttons and a journal](https://raw.githubusercontent.com/wiki/roileaf/pf2e-docker/images/bar-pages.png)
 
-- **Change the page:** click its number, turn the mouse wheel over the bar, or press Alt+1 to Alt+5.
-- **Start a page:** click the **+** under the numbers, or drop something on it.
-- **Put something on another page:** drop it on that page's number.
+- **Change the page:** click the page button for the next page, right-click it for the one before, or use the arrows. The mouse wheel over the bar and Alt+1 to Alt+5 work too. From the last page it goes round to the first.
+- **Start a page:** click the **+** under the arrows, or drop something on it.
+- **Put something on another page:** while dragging, rest on the page button to turn the page, then drop it on a slot.
 
 ### What can be a shortcut
 
@@ -82,6 +92,8 @@ The creature you target is beside **End turn**. Click its name to open its [[cre
 
 Point at a strike, spell, action or item to read it without opening a sheet. The card opens beside the dock, so the map stays in view. Move the pointer onto the card to scroll it or use its links.
 
+A weapon's card shows its reach, or its range for a ranged weapon, and how many actions it takes to reload. With a target, a line on the card checks the range against it, such as "Range 60/360 ft · −2", or says it is out of range.
+
 ![The info card beside the dock](https://raw.githubusercontent.com/wiki/roileaf/pf2e-docker/images/4-info-card.png)
 
 ## Tabs
@@ -90,8 +102,8 @@ A tab closes once you use something from it. You can turn that off in [[Settings
 
 | Tab | What is in it |
 | --- | --- |
-| Strikes | Attacks, damage and critical damage, range, and drawing, gripping and reloading |
-| Actions | Your own actions, then the basic ones. For NPCs and familiars it is called Abilities |
+| Strikes | Attacks, damage and critical damage, range, and drawing, gripping and reloading. In Starfinder, area weapons with Area Fire and automatic weapons with Auto-Fire |
+| Actions | Your own actions, then the basic ones. For NPCs and familiars it is called Abilities, and also lists their passive abilities |
 | Spells | Spells with the slots, focus points or uses left, and rituals |
 | Inventory | Everything you carry, by where it is |
 | Skills | What you can do with your skills, sorted by purpose, and the skills themselves |
@@ -105,6 +117,8 @@ Spells shows only for characters who cast, and Inventory only for creatures that
 Your reactions aren't in this tab during a fight. They are always in view in the panel beside the bar, with the uses you have left. A creature without any has no such panel.
 
 ![The Actions tab](https://raw.githubusercontent.com/wiki/roileaf/pf2e-docker/images/actions.png)
+
+An NPC's passive abilities are listed too, and auras are tinted, with their radius. An NPC strike or ability that has only the system's stock picture takes the art of the same weapon, feat or monster ability from the system's compendiums.
 
 **Recall Knowledge** asks which creature it is about when you haven't targeted exactly one. **Something else** is for a symbol or a place, for example: one secret roll that only the GM sees, unless PF2e's setting **Show Secret Checks** is on.
 
@@ -132,11 +146,13 @@ The actions are sorted by what they are for: hinder a foe, get around, stay unse
 
 **Skills tab: order** in the [[Settings]] sorts each group from A to Z.
 
+In Starfinder worlds, the Skills tab groups Hack, Operate Device, Drive and the other vehicle actions under **Machines**.
+
 If the GM shows you a button, it glows. If it's in another tab, or a filter hides it, what leads there glows first. Click what glows until you get there.
 
 ### Inventory
 
-Click an item to hold, wear, stow or drop it. Consumables are used with a click, so right-click those to move them. On your turn in a fight, moving gear takes its actions. The gem invests an item. Coins, Bulk and invested items are on top.
+Click an item to hold, wear, stow or drop it. Consumables are used with a click, so right-click those to move them. On your turn in a fight, moving gear takes its actions. The gem invests an item. Coins, Bulk and invested items are on top. An item's Bulk is a small badge on the corner of its picture.
 
 ![The Inventory tab](https://raw.githubusercontent.com/wiki/roileaf/pf2e-docker/images/3-dock-inventory.png)
 
@@ -170,10 +186,12 @@ Press **Ctrl+K** or click the magnifying glass, and type part of a name. Use the
 
 ## Size, place and colours
 
-- **Move the dock:** drag its handle.
+- **Move the dock:** drag its handle. **Dock: where it sits** puts it in the middle of the bottom edge or in the bottom-left corner.
 - **Resize the dock:** drag the grip beside the handle.
 - **Resize an open tab:** drag its top edge, its sides or its top corners.
 - Double-click any of these to put it back.
+
+With no token selected the dock closes, unless **Dock: stay open without a token** is on. The GM's empty dock shows the party instead: see [[For GMs|For-GMs]].
 
 **Colours** in the settings offers Slate, which is blue-grey, and Charcoal, a plain grey.
 

@@ -1,6 +1,8 @@
 ## Install
 
-You need Foundry VTT v14 and the PF2e system 8.5 or newer.
+You need Foundry VTT v14 and the PF2e system 8.5 or newer. Docker also runs in Starfinder Second Edition worlds.
+
+You can also install it from Foundry's own list: search for **PF2e Docker** under **Install Module**.
 
 1. In Foundry's setup screen, open **Add-on Modules** and click **Install Module**.
 2. Paste this into **Manifest URL** and click **Install**:
@@ -29,6 +31,6 @@ While others act, the dock folds to one line with your hit points and reactions.
 
 ## Make it yours
 
-- Drag what you use most onto the bar: buttons, conditions, effects, macros or journals. It has up to five pages of ten slots.
+- Drag what you use most onto the bar: buttons, conditions, effects, macros or journals. It has up to five pages of ten slots, and a bar of its own for exploring, combat and downtime.
 - Drag the handle on the dock's top edge to move the dock, and the grip beside it to resize it.
 - Choose **Colours** and the other options in [[Settings]].
