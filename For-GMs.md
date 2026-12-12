@@ -49,6 +49,8 @@ To have the award open by itself when a fight ends, turn on **Party: award XP wh
 
 When someone can't find a button, point at it on your dock and press **Alt+L**. It glows on every player's dock. If it's in another tab there, or a filter hides it, what leads there glows first, so they learn the way.
 
+Anything on the dock can be shown: a strike, spell, item, skill or action, the tabs, the mode tabs and pages, the side panel's rows, the action glyphs, hero points and the skill filters. Point at a slot on your bar and players are led to where that thing lives in their own drawer, since their bar holds different things. What belongs to one creature alone, such as a monster's own strikes and spells, can't be shown.
+
 ![A player's dock: only Talk is showing, so the group that has Trip glows](https://raw.githubusercontent.com/wiki/roileaf/pf2e-docker/images/gm-show-button.png)
 
 Press Alt+L on the same button to stop. The button needs to be on your dock too, so select a character who has it. Players can turn the glow off with **Glow when the GM shows you a button**. Assistant GMs can show buttons as well.
