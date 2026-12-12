@@ -22,6 +22,10 @@ For the GM, the frames also step aside while the empty dock shows the party. Sel
 
 Each mode has its own bar, and by default the bar follows the moment: a fight shows the combat bar. The tabs on the dock's top edge show which one is on screen. To change bars only by hand, turn off **Dock: bar follows the mode**.
 
+## The Exploration tab is gone
+
+It shows only outside fights, with the exploring bar on screen. Click the compass on the dock's top edge.
+
 ## Something I added while exploring shows in combat too
 
 Before 1.3.5, a mode you had never changed showed the exploring bar. Right-click the slot in the combat bar and remove it. From then on, combat has its own bar.

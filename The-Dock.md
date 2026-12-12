@@ -49,6 +49,8 @@ A strike's slot has a small mark for what it is: a sword for melee, a bow for ra
 
 Exploring, combat and downtime each have their own bar, with five pages each. The tabs on the dock's top edge, a compass, crossed swords and a mug, show which one is on screen. Click a tab to see or arrange that mode's bar ahead of time.
 
+The rest of the dock follows the bar on screen. With the combat or downtime bar up while you explore, the panel beside the bar shows your reactions instead of **Exploring as**, and the Exploration tab is hidden. The compass brings both back.
+
 By default the bar follows the moment: a fight brings up the combat bar, and its end the exploring one. Downtime comes up while the GM has it on. To change bars only by hand, turn off **Dock: bar follows the mode**.
 
 A mode you have never changed starts as a copy of the exploring bar. Once you change the exploring bar, the other modes keep what they showed, so something you add while exploring doesn't turn up in a fight.
@@ -158,7 +160,7 @@ Click an item to hold, wear, stow or drop it. Consumables are used with a click,
 
 ### Exploration
 
-Outside encounters, pick what your character does while exploring. The activities are also in the dock's side panel. The bed beside your name is Rest for the Night.
+Outside encounters, pick what your character does while exploring. The activities are also in the dock's side panel. Both show only while the exploring bar is on screen. The bed beside your name is Rest for the Night.
 
 ![The Exploration tab](https://raw.githubusercontent.com/wiki/roileaf/pf2e-docker/images/exploration.png)
 
