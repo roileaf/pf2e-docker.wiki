@@ -4,6 +4,10 @@
 - Check that **Show the dock** is on in your settings, and that the GM hasn't turned **Dock** off for the world.
 - In a fight the dock folds to one line while others act. Click the arrow, or turn off **Dock: fold while others act**.
 
+## The tab names are cut off, or there are faces for the whole party
+
+Before 1.3.12, players who own each other's characters got a face for every one of them above the dock, which left the tabs too little room. Update to 1.3.12 or later: each player now gets faces only for their own creatures, and a crowded tab name ends in "…".
+
 ## The number keys don't use the dock's slots
 
 If you turned off **Dock: Macros tab instead of Foundry's macro bar**, the number keys stay with Foundry's bar. Turn off **Dock: leave the number keys to Foundry's macro bar** to give them to the dock.

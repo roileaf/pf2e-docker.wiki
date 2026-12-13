@@ -15,7 +15,7 @@ The settings call the initiative tracker the *initiative ribbon*.
 | **Dock size** | You | 1 (0.7 to 1.4) | Make the dock larger or smaller on this client. |
 | **Dock: where it sits** | You | Bottom middle | In the middle of the bottom edge, or in the bottom-left corner, with the players list moved up above it. |
 | **Dock: stay open without a token** | You | Off | Keep the dock on screen when no token is selected, with your macros in it. Handy for a GM who has no creature of their own. |
-| **Colours** | You | Slate (blue-grey) | The look of the dock, the tracker and everything else from this module, on this client. |
+| **Colours** | You | Slate (blue-grey) | The look of the dock, the tracker and everything else from this module, on this client. Twelve to pick from: Slate, Charcoal, Crimson, Verdant, Midnight, Ember, Arcane, Glacier, Starfield, Abyssal, Parchment (light, for bright maps) and High contrast. |
 | **Dock bar** | You | On | Ten slots in the middle of the dock, filled to start with, and up to five pages of them. Drag anything onto a slot: a dock button, a macro, or something from a sheet, the sidebar or a compendium. Drag a slot off the bar to clear it. Number keys 1–0 use the slots, Alt+1–5 or the mouse wheel change the page. |
 | **Dock: bar follows the mode** | You | On | Exploring, combat and downtime each have a bar of their own, five pages each. With this on, the bar changes to the mode's own when a fight starts or ends, or the GM starts downtime. With it off, it changes only when you click a mode tab on the dock's top edge. In a fight it is always the combat bar. |
 | **Hide Foundry's macro bar** | You | Off | Never show Foundry's macro bar, even with the dock closed. Your macros stay in the dock's Macros tab. |
