@@ -6,7 +6,7 @@
 
 ## The tab names are cut off, or there are faces for the whole party
 
-Before 1.3.12, players who own each other's characters got a face for every one of them above the dock, which left the tabs too little room. Update to 1.3.12 or later: each player now gets faces only for their own creatures, and a crowded tab name ends in "…".
+Before 1.3.12, players who own each other's characters got a face for every one of them above the dock, which left the tabs too little room. Update to 1.3.13 or later: each player gets faces only for their own creatures, in a row of their own above the tabs, so the tab names keep their room. A tab name that still doesn't fit ends in "…".
 
 ## The number keys don't use the dock's slots
 

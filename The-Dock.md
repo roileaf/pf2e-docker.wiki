@@ -4,7 +4,7 @@
 
 The left side has the portrait, hit points, AC, saves, Perception and speed. Click a save or Perception to roll it.
 
-If you have more than one creature on the scene, such as a familiar, an animal companion or a summon, their faces sit in a row above the dock, with their hit points. Click a face to switch to that creature. Other players' characters aren't in the row, even if you own them too, unless you have one on the dock.
+If you have more than one creature on the scene, such as a familiar, an animal companion or a summon, their faces sit in a row of their own above the dock's tabs, with their hit points. Click a face to switch to that creature. Other players' characters aren't in the row, even if you own them too, unless you have one on the dock.
 
 Click the hit points to change them. Type what you would say:
 
