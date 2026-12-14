@@ -42,7 +42,7 @@ Change the keys in Foundry under **Configure Controls**, in the PF2e Docker sect
 
 Shift+click a spell, action or item to open its sheet.
 
-Drag the dock's handle to move it, and its corner grip sideways to resize it. Double-click either to put it back. The tracker, party frames and clock resize from their corner the same way.
+Drag the dock's handle to move it, and its corner grip sideways to resize it. Double-click either to put it back. The tracker, party frames and clock resize from their corner the same way. The party frames move only by the grip above them, and its lock keeps them in place.
 
 ## Clock and dice
 

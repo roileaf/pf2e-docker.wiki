@@ -16,11 +16,20 @@ While your dock shows the party, the party frames step aside. They come back whe
 
 ## The party strip
 
-Under **Select a token, or pick** is the party strip. With a token selected, the strip is on the party frames instead. The crossed-out eye is a reminder that its checks are secret: only GMs see the results.
+Under **Select a token, or pick** is the party strip. With a token selected, the strip is on the party frames instead.
+
+The eye at its start decides where the checks go. Click it to switch:
+
+- **Crossed out:** secret checks. Everyone rolls at once and only GMs see the results.
+- **Open:** a prompt in the chat. Everyone sees it, and each player rolls from its button, against the DC when one is filled in.
+
+PF2e Docker remembers your choice.
 
 | Button | What it does |
 | --- | --- |
-| **Perception**, **Stealth** | Rolls that check for everyone at once |
+| Eye | Secret checks (crossed out) or a prompt in the chat (open) |
+| **Perception**, **Stealth** | That check for everyone at once |
+| **Fortitude**, **Reflex**, **Will** | That saving throw for everyone at once |
 | **⋯** | Any other check: a save, a skill or a lore |
 | **DC** | Type a DC to see each degree of success |
 | **Lvl** | Picks a DC by level, with the party's level marked |
@@ -28,7 +37,9 @@ Under **Select a token, or pick** is the party strip. With a token selected, the
 | Bed | Rest for the Night for the whole party. PF2e asks first |
 | **XP** | Opens the XP award. With milestones it says **Level up** |
 
-The results of a party check go to you alone, in PF2e's own colours for each degree of success.
+The results of a secret party check go to you alone, in PF2e's own colours for each degree of success.
+
+![The party strip with the eye open, a row of saves and DC 18 filled in](https://raw.githubusercontent.com/wiki/roileaf/pf2e-docker/images/gm-strip-prompt.png)
 
 ![Secret checks above the party frames, with the list of DCs by level](https://raw.githubusercontent.com/wiki/roileaf/pf2e-docker/images/gm-dc-by-level.png)
 
@@ -40,6 +51,10 @@ The results of a party check go to you alone, in PF2e's own colours for each deg
 - **Everyone:** one amount for the whole party. Each member also has their own box, to give someone more or nothing.
 - Each row shows the member's new total. Someone who reaches a level gets a green **Level** tag.
 - **Award** gives it out. Enter does the same, and Esc closes the award.
+
+Once you award XP, a card in the chat shows everyone who got how much, and who is ready to level up. Milestone level-ups get a card with the new levels.
+
+![The XP card in the chat](https://raw.githubusercontent.com/wiki/roileaf/pf2e-docker/images/xp-chat.png)
 
 With **Party: levelling** set to milestones, the button says **Level up**. Tick who goes up and click **Level up**. Nobody goes past level 20.
 

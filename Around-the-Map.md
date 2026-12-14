@@ -1,4 +1,4 @@
-Drag the tracker, party frames, clock or dice tray to move them. Alt+double-click puts them back.
+Drag the tracker, clock or dice tray to move them; the party frames move by their grip. Alt+double-click puts them back.
 
 ## Initiative tracker
 
@@ -30,9 +30,13 @@ Point at a token for a small tag with its distance, its health and one thing tha
 
 Everyone's health, with their distance in a fight or their exploration activity outside one. By default the frames hide during encounters, because the tracker already shows the party. Turn off **Party frames: hide during encounters** to keep them.
 
+To move the frames, drag the grip on the small bar above them. The rows and the gaps between them don't move the frames, so a click that slips won't drag them away. Click the lock beside the grip to keep them where they are; it turns gold, and the grip does nothing until you click the lock again. Each browser keeps its own lock.
+
+![The party frames' grip and lock: unlocked on the left, locked on the right](https://raw.githubusercontent.com/wiki/roileaf/pf2e-docker/images/party-grip-lock.png)
+
 Frames moved to the lower half of the screen grow upward, with the first member at the bottom.
 
-**Party frames: beside the dock** pins them to the dock's left edge, at the dock's size. When the dock is in the bottom-left corner, they go to its right, or on top of it if there's no room before the sidebar. They can't be dragged while pinned.
+**Party frames: beside the dock** pins them to the dock's left edge, at the dock's size. When the dock is in the bottom-left corner, they go to its right, or on top of it if there's no room before the sidebar. They can't be dragged while pinned, so the grip and lock are hidden.
 
 For the GM, the frames step aside while the empty dock shows the party: see [[For GMs|For-GMs]].
 

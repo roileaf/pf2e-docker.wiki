@@ -66,7 +66,7 @@ The settings call the initiative tracker the *initiative ribbon*.
 
 | Setting | For | Default | What it does |
 | --- | --- | --- | --- |
-| **Party frames: GM checks** | Everyone | On | For the GM: each member's AC, Perception, Stealth and Will, and the party strip: secret checks for the whole party, a DC, hero points, Rest for the Night and the XP award. |
+| **Party frames: GM checks** | Everyone | On | For the GM: each member's AC, Perception, Stealth and Will, and the party strip: checks and saves for the whole party, secret or as a prompt in the chat, a DC, hero points, Rest for the Night and the XP award. |
 | **Party: levelling** | Everyone | Experience points | The party strip awards experience points, or, with milestones, takes members up a level. |
 | **Party: award XP when a fight ends** | You | Off | For the GM: the XP award opens when an encounter ends, filled with what it was worth. |
 | **Party frames: show GM checks** | You | On | Show them on this computer. |
