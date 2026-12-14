@@ -13,7 +13,7 @@ None of these are needed. PF2e Docker notices them by itself.
 
 ## PF2e Combater
 
-Use PF2e Combater 3.7.0 or newer. The arrows in a step's menu and the tactic need it. In 3.6.0, clicking a planned step can do nothing while several tokens are selected.
+Use PF2e Combater 3.7.0 or newer. The arrows in a step's menu and the tactic need it. In 3.6.0, clicking a planned step can do nothing while several tokens are selected. From 3.8.4, a planned Exploit Vulnerability also Raises the Shield for a thaumaturge with the shield implement, the same as from the dock.
 
 - A green dot marks what can be used on an enemy from where you stand. What can't is dimmed, and its hover text says why.
 - Your planned turn shows as steps beside **End turn**. Click a step to run or undo it, and right-click it for everything else.

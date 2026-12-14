@@ -30,6 +30,7 @@ In an encounter, the dock counts your actions and your reaction:
 - Spending more than you have shows a warning, but never stops you.
 - The bonus for your next attack is highlighted, with the multiple attack penalty counted. Spell attacks and attack actions such as Trip count too.
 - Actions that make Strikes or Strides as part of themselves pay for them. After Sudden Charge, the two Strides and the Strike that follow take no more actions. Twin Takedown, Flurry of Blows and Double Slice work the same way. Those Strikes still count toward the multiple attack penalty. Using anything else first ends what the action had left.
+- A thaumaturge with the shield implement Raises a Shield for free with Exploit Vulnerability, from 5th level, as the shield implement's initiate benefit says. The shield goes up when you use Exploit Vulnerability from the dock, if it's in your hand and not already raised. PF2e's **Use Exploit Vulnerability** button in the chat doesn't raise it.
 
 An eidolon shares its summoner's actions, reaction and attack penalty. Animal companions, summoned creatures and familiars have two actions of their own in their master's turn.
 
@@ -182,6 +183,7 @@ They are in the row above the hit points, next to your reaction.
 - **+** opens the list of conditions, with − and + beside each. Right-click **+** to add one for a set time.
 - Click a condition to raise it. Right-click or Shift+click to lower it.
 - Effects show the time they have left, such as 3r for three rounds. The last round is amber.
+- Point at an effect for its info card. One with no description still gets a card, with its name and what clicks do.
 
 ![The list of conditions](https://raw.githubusercontent.com/wiki/roileaf/pf2e-docker/images/conditions.png)
 
