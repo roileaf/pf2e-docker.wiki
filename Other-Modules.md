@@ -5,6 +5,7 @@ None of these are needed. PF2e Docker notices them by itself.
 | PF2e Combater | Marks what works from where you stand. Adds the planned turn, Auto-fill, Delay and Ready, learned intel, and one shared action count |
 | PF2e Visioner | Cover on the creature card, Take Cover through its preview, and its hidden-health rule |
 | PF2e Guarder | Guardian reactions in the tracker |
+| PF2e Workbench | Its Treat Wounds and Battle Medicine macro, for both from the dock |
 | Range Finder | Ranges on the map while you point at a strike, spell or action |
 | PF2e Dailies | Daily preparations from the dock |
 | PF2e See Simple Scale Statistics | Grades an NPC's numbers from Terrible to Extreme, for the GM |
@@ -25,7 +26,13 @@ Use PF2e Combater 3.7.0 or newer. The arrows in a step's menu and the tactic nee
 
 ![Delay and Ready beside End turn](https://raw.githubusercontent.com/wiki/roileaf/pf2e-docker/images/delay-ready.png)
 
+PF2e Combater's catalog also tells the dock which Strikes and Strides an action such as Sudden Charge includes. Without it, the dock reads the action's own text.
+
 While the dock is on screen, the window PF2e Combater opens by itself each turn is put away. One you open yourself stays. To get the window back, turn off **Dock instead of Combater's window**.
+
+## PF2e Workbench
+
+Treat Wounds and Battle Medicine from the dock run Workbench's own macro. It asks which one, picks the DC, heals your target and gives the immunity effect. Battle Medicine still takes its action from the turn. Without Workbench, the dock uses PF2e's own Treat Wounds.
 
 ## Calendaria
 

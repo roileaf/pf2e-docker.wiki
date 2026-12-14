@@ -29,6 +29,7 @@ In an encounter, the dock counts your actions and your reaction:
 - Slowed, stunned and quickened change how many you have.
 - Spending more than you have shows a warning, but never stops you.
 - The bonus for your next attack is highlighted, with the multiple attack penalty counted. Spell attacks and attack actions such as Trip count too.
+- Actions that make Strikes or Strides as part of themselves pay for them. After Sudden Charge, the two Strides and the Strike that follow take no more actions. Twin Takedown, Flurry of Blows and Double Slice work the same way. Those Strikes still count toward the multiple attack penalty. Using anything else first ends what the action had left.
 
 An eidolon shares its summoner's actions, reaction and attack penalty. Animal companions, summoned creatures and familiars have two actions of their own in their master's turn.
 

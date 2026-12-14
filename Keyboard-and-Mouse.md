@@ -38,11 +38,12 @@ Change the keys in Foundry under **Configure Controls**, in the PF2e Docker sect
 | Portrait | Open the sheet | Show its image to the players (GM) |
 | Party member in the GM's empty dock | Select their token and pan to it | |
 | Hero point button on the party strip (GM) | A hero point for everyone | Take one back from everyone |
+| Hero button on a secret check result (GM) | Reroll that character's check with a hero point | |
 | Health state swatch (GM, settings) | Open its colours | |
 
 Shift+click a spell, action or item to open its sheet.
 
-Drag the dock's handle to move it, and its corner grip sideways to resize it. Double-click either to put it back. The tracker, party frames and clock resize from their corner the same way. The party frames move only by the grip above them, and its lock keeps them in place.
+Drag the dock's handle to move it, and its corner grip sideways to resize it. Double-click either to put it back. The tracker, party frames and clock resize from their corner the same way. The party frames move from anywhere but the DC box, and the lock on their corner keeps them in place.
 
 ## Clock and dice
 

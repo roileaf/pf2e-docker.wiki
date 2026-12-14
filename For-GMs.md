@@ -37,7 +37,21 @@ PF2e Docker remembers your choice.
 | Bed | Rest for the Night for the whole party. PF2e asks first |
 | **XP** | Opens the XP award. With milestones it says **Level up** |
 
-The results of a secret party check go to you alone, in PF2e's own colours for each degree of success.
+The results of a secret party check go to you alone. Each character has a row with their modifier, the d20 they rolled and their total. The total is filled green for a natural 20 and red for a natural 1.
+
+With a DC filled in, each row's edge and total take the colour of its degree of success: green for a critical success, blue for a success, amber for a failure and red for a critical failure. Criticals are filled. Point at a total to read its degree.
+
+### Reroll with a hero point
+
+Each row ends with a small hero button. Click it to spend one of that character's hero points and reroll their check in secret. A mythic character spends a mythic point instead. As the rules say, the new roll stands, even if it is worse.
+
+The card changes in place: the new result, a hero mark, and the old total crossed out. Each character can reroll once per check. Someone with no hero points left gets a warning, and nothing is spent.
+
+Only cards from 1.3.23 on have the button.
+
+### The prompt in the chat
+
+With the eye open, the check goes to the chat as one wide button. Each player clicks it to roll, against the DC when one is filled in. The speech bubble at its end posts the check again.
 
 ![The party strip with the eye open, a row of saves and DC 18 filled in](https://raw.githubusercontent.com/wiki/roileaf/pf2e-docker/images/gm-strip-prompt.png)
 
