@@ -132,6 +132,8 @@ An NPC's passive abilities are listed too, and auras are tinted, with their radi
 
 ![The list of creatures for Recall Knowledge](https://raw.githubusercontent.com/wiki/roileaf/pf2e-docker/images/recall-list.png)
 
+With PF2e Toolbelt's Hero Actions on, a character's hero actions have a group of their own here. See [Other Modules](Other-Modules#pf2e-toolbelt).
+
 ### Spells
 
 Click a spell to cast it. The diamonds are the slots you have left in that rank: click one to set how many remain, or right-click to spend one.

@@ -10,6 +10,7 @@ None of these are needed. PF2e Docker notices them by itself.
 | PF2e Dailies | Daily preparations from the dock |
 | PF2e See Simple Scale Statistics | Grades an NPC's numbers from Terrible to Extreme, for the GM |
 | Calendaria | Its date, weather, season, moon, festivals and notes on the clock |
+| PF2e Toolbelt | Its Hero Actions on the Actions tab |
 
 ## PF2e Combater
 
@@ -39,6 +40,18 @@ Treat Wounds and Battle Medicine from the dock run Workbench's own macro. It ask
 With Calendaria on, the clock shows Calendaria's date and year, sunrise and sunset, and a daylight bar that follows them. Tags show the weather and temperature, the season, the moon phase and today's festival. Up to three of today's notes are listed: click one to open it. A click on the clock opens Calendaria's calendar, and the GM's click on the weather tag opens its weather picker. In a fight the clock stays one line, with the temperature and how many notes the day has.
 
 With Calendaria's **sync clock with pause** on, the clock shows whether time is running: a green edge and a live dot while it runs, an amber edge and a pause mark while it is stopped.
+
+## PF2e Toolbelt
+
+With Toolbelt's **Hero Actions** turned on, the Actions tab has a **Hero actions** group for a character. Each action they drew from the Hero Point Deck is a card there.
+
+- Click a card to use it. Toolbelt spends a hero point and posts the action to the chat.
+- Point at a card to read the action.
+- Right-click a card to use it, post it to the chat without using it, or discard it.
+- **Draw** shows while the character has more hero points than actions, and **Discard** while they have more actions than hero points. Discard asks which one to drop. Until they do, the cards are greyed out.
+- **Trade** shows when Toolbelt allows trading. The GM also has **Give**.
+
+Toolbelt's own rules apply, and its windows open for drawing, trading and giving. Hero actions don't go on the bar: each one is used once.
 
 ## Range Finder
 
