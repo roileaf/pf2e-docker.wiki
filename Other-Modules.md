@@ -45,13 +45,50 @@ With Calendaria's **sync clock with pause** on, the clock shows whether time is 
 
 With Toolbelt's **Hero Actions** turned on, the Actions tab has a **Hero actions** group for a character. Each action they drew from the Hero Point Deck is a card there.
 
+![Hero actions on the Actions tab](https://raw.githubusercontent.com/wiki/roileaf/pf2e-docker/images/hero-dock.png)
+
 - Click a card to use it. Toolbelt spends a hero point and posts the action to the chat.
 - Point at a card to read the action.
 - Right-click a card to use it, post it to the chat without using it, or discard it.
 - **Draw** shows while the character has more hero points than actions, and **Discard** while they have more actions than hero points. Discard asks which one to drop. Until they do, the cards are greyed out.
 - **Trade** shows when Toolbelt allows trading. The GM also has **Give**.
 
-Toolbelt's own rules apply, and its windows open for drawing, trading and giving. Hero actions don't go on the bar: each one is used once.
+Toolbelt keeps the rules and the cards. Docker opens its own windows for them, in place of Toolbelt's. Hero actions don't go on the bar: each one is used once.
+
+### Hand
+
+**Hand** opens the character's cards in full, the trigger set apart from what the card does. Each card has **Use**, **Chat** and **Discard**. Draw, Trade and (for the GM) Give are at the foot, with the hero points beside them. The window keeps up as the hand changes.
+
+![A character's hand of hero actions](https://raw.githubusercontent.com/wiki/roileaf/pf2e-docker/images/hero-hand.png)
+
+### Give (GM)
+
+**Give** shows the whole Hero Point Deck. Each card shows its name and trigger; point at one to read the whole card beside the list.
+
+- Pick who gets them at the top. The number by each name is how many cards they hold.
+- Search by name, trigger or text.
+- **Held by** marks a card someone you picked already has. A card everyone picked holds is dimmed, and nobody is given a card twice.
+- Pick as many cards as you like, then **Give**. **Post to chat** says who got what. In a deck where each card comes up once, **Mark as drawn** takes them out of the deck too.
+
+![Giving hero actions from the deck](https://raw.githubusercontent.com/wiki/roileaf/pf2e-docker/images/hero-give.png)
+
+### Trade
+
+**Trade** lays your cards beside another character's. Pick theirs at the top, then one card on each side.
+
+- If you control both characters, **Swap** trades them at once and posts it to the chat.
+- Otherwise **Offer trade** sends Toolbelt's usual request, and the other player accepts or turns it down. Tick **Let them choose** to offer your card and let them pick which of theirs to give.
+- When Toolbelt keeps hands private, you see their cards face down and they choose.
+
+Toolbelt only allows a trade while the character holds as many cards as they have hero points, and only with characters a player owns.
+
+![Trading a hero action](https://raw.githubusercontent.com/wiki/roileaf/pf2e-docker/images/hero-trade.png)
+
+### New cards
+
+When a character draws cards, is given some or gets one in a trade, their player sees the new cards turn face up. The GM sees them for draws made from their own screen.
+
+![New hero actions turned face up](https://raw.githubusercontent.com/wiki/roileaf/pf2e-docker/images/hero-reveal.png)
 
 ## Range Finder
 
