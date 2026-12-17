@@ -16,7 +16,7 @@ Each player picks the tracker's look for their own screen with **Initiative ribb
 | **Track** | Portraits threaded on a line, gold for the rest of this round |
 | **Banners** | Banners hang from a rod, longer the sooner they act |
 | **Spotlight** | A card for the one acting now, the rest small beside it |
-| **Carousel** | Framed portraits with their initiative and a name label |
+| **Carousel** | Framed portraits with their initiative and a name label. A long name ends in … and shows whole on hover |
 
 In every look but the strip, the one acting now also shows the next two effects or conditions to end, with the rounds left. When the turn changes, the cards glide to their new places, unless your system asks for less motion. PF2e Combater's action glyphs stay clickable in every look.
 

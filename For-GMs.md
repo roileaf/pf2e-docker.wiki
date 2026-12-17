@@ -14,6 +14,36 @@ With no token selected, your dock shows the party. Each member has the portrait 
 
 While your dock shows the party, the party frames step aside. They come back when you select a token.
 
+## Journals
+
+The **Journals** tab sits beside **Macros** on your dock, with or without a token selected. It is yours alone: players don't have it.
+
+![The Journals tab](https://raw.githubusercontent.com/wiki/roileaf/pf2e-docker/images/journals-tab.png)
+
+- **This scene** has the journal linked to the scene on screen, and its page when one is set. **Link a journal** (or **Change**) opens a search to pick another, or **Unlink** it.
+- **Pinned** keeps the journals you reach for. Drag a journal or a page here from the sidebar. Drop one onto a pin to put it before that one.
+- **Recent** fills itself with the journals you opened lately.
+- Click a card to open it. A page opens its journal at that page. Shift+click pins it.
+- Right-click a card to open it, show it to the players, pin or unpin it, link it to this scene, or forget it (recent ones).
+
+Each GM has their own pins and recent list.
+
+### Finding a journal
+
+Type in the box at the top to search every journal and page in the world. Each result shows its journal (for a page) or its folders. Every word you type must be found, in the name, its journal or its folders, so `keep b` finds the B pages of the Sunken Keep. Up and Down move, Enter opens, Shift+Enter pins, Esc clears.
+
+![Searching every journal and page](https://raw.githubusercontent.com/wiki/roileaf/pf2e-docker/images/journals-search.png)
+
+![Linking a journal to the scene from the dock](https://raw.githubusercontent.com/wiki/roileaf/pf2e-docker/images/journals-link.png)
+
+### The scene's journal in its settings
+
+In a scene's settings, the **Journal** field replaces Foundry's two menus. Click it and type to find a journal, or one page of it, among all of them. Beside it, **Open** opens what is linked and the cross unlinks it. Under it is the page, so you can see you picked the right one. Saving works as before.
+
+![The scene's journal with a preview of the page](https://raw.githubusercontent.com/wiki/roileaf/pf2e-docker/images/scene-journal.png)
+
+![Searching for the scene's journal](https://raw.githubusercontent.com/wiki/roileaf/pf2e-docker/images/scene-journal-search.png)
+
 ## The party strip
 
 Under **Select a token, or pick** is the party strip. With a token selected, the strip is on the party frames instead.

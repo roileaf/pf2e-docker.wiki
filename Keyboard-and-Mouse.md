@@ -45,6 +45,7 @@ Change the keys in Foundry under **Configure Controls**, in the PF2e Docker sect
 | Consumable in Inventory | Use it | Move it |
 | Macro | Run it | Edit or remove it. Drag to reorder, or onto a slot |
 | Portrait | Open the sheet | Show its image to the players (GM) |
+| Journal or page in Journals (GM) | Open it. Shift+click pins it | Open, show to players, pin or unpin, link to this scene, forget |
 | Party member in the GM's empty dock | Select their token and pan to it | Open their card, or close it |
 | Hero point button on the party strip (GM) | Open the hero points popup | |
 | Hero button on a secret check result (GM) | Reroll that character's check with a hero point | |
