@@ -32,8 +32,8 @@ PF2e Docker remembers your choice.
 | **Fortitude**, **Reflex**, **Will** | That saving throw for everyone at once |
 | **⋯** | Any other check: a save, a skill or a lore |
 | **DC** | Type a DC to see each degree of success |
-| **Lvl** | Picks a DC by level, with the party's level marked |
-| Hand | Gives everyone a hero point. Right-click takes one back |
+| **Lvl** | Picks a DC by level, with the party's level marked. Harder steps take PF2e's rarity colours: uncommon for hard (+2), rare for very hard (+5), unique for incredibly hard (+10) |
+| Hand | Opens the hero points popup. See [Hero points](#hero-points) |
 | Bed | Rest for the Night for the whole party. PF2e asks first |
 | **XP** | Opens the XP award. With milestones it says **Level up** |
 
@@ -56,6 +56,21 @@ With the eye open, the check goes to the chat as one wide button. Each player cl
 ![The party strip with the eye open, a row of saves and DC 18 filled in](https://raw.githubusercontent.com/wiki/roileaf/pf2e-docker/images/gm-strip-prompt.png)
 
 ![Secret checks above the party frames, with the list of DCs by level](https://raw.githubusercontent.com/wiki/roileaf/pf2e-docker/images/gm-dc-by-level.png)
+
+### Roll an inline check for the whole party
+
+Hold **Alt** and click the post-to-chat icon of an inline check, such as `@Check[perception|dc:22]` in a journal, a sheet or the chat. Every party member rolls it at once, as a secret party check against the link's DC, with the hero point rerolls. A plain click still posts it to the chat.
+
+## Hero points
+
+The hand on the party strip opens the hero points popup.
+
+- Each member's points are pips. Click a pip to set how many they have.
+- A row at the top gives everyone a point, or takes one back from everyone.
+- Before anything is given, pips being added are ringed, pips being taken back turn red, and each row shows the change, such as 1 → 2.
+- **Give** writes the changes and posts a card in the chat with what each member had and has now.
+
+Mythic characters' mythic points work the same way.
 
 ## Awarding XP
 

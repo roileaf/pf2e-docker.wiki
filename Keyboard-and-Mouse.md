@@ -8,6 +8,9 @@
 | Ctrl+K | Search |
 | Alt+L (GM) | Make the dock button you point at glow for the players |
 | Alt+D | Go to the dock. Again: the tracker, then the party frames |
+| Ctrl+Shift+1 to 0 | Save the selected tokens as that [control group](Around-the-Map#control-groups) |
+| Alt+Shift+1 to 0 | Select that control group. Twice quickly: go to it as well |
+| Alt+click a check's post-to-chat icon (GM) | Roll that inline check for the whole party, in secret |
 | Tab, Enter or Space | Move between buttons and click, once you are in a panel |
 | Arrow keys | Move in lists and menus |
 | Esc | Leave the panel, or close a list |
@@ -21,7 +24,11 @@ Change the keys in Foundry under **Configure Controls**, in the PF2e Docker sect
 | Action or reaction glyph | Spend it | Get it back |
 | Hit points | Damage, heal or set | |
 | Weapon on the bar | Roll the next attack | Pick another attack, or remove it |
+| Skill action on the bar | Roll it with the slot's skill | Roll it once with another skill, or remove it |
 | Other slot on the bar | Use it | Remove it |
+| Action in Skills | Roll it | Other ways to roll it, another skill, or hide it |
+| Hero action in Actions (PF2e Toolbelt) | Use it for a hero point | Use it, post it to the chat, or discard it |
+| Control group chip | Select its tokens | Rename, save the selection into it, or delete it |
 | Page button beside the bar | Next page | The page before |
 | Mode tab on the top edge | Show that mode's bar | |
 | Attack bonus in Strikes | Roll it | Choose the attack penalty |
@@ -37,7 +44,7 @@ Change the keys in Foundry under **Configure Controls**, in the PF2e Docker sect
 | Macro | Run it | Edit or remove it. Drag to reorder, or onto a slot |
 | Portrait | Open the sheet | Show its image to the players (GM) |
 | Party member in the GM's empty dock | Select their token and pan to it | |
-| Hero point button on the party strip (GM) | A hero point for everyone | Take one back from everyone |
+| Hero point button on the party strip (GM) | Open the hero points popup | |
 | Hero button on a secret check result (GM) | Reroll that character's check with a hero point | |
 | Health state swatch (GM, settings) | Open its colours | |
 

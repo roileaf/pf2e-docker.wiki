@@ -41,6 +41,7 @@ Ten slots hold strikes, spells, actions, items, macros and almost anything else.
 - **Fill it:** drag something onto a slot. See [what can be a shortcut](#what-can-be-a-shortcut).
 - **Use it:** click the slot, or press its number, 1 to 0.
 - **Weapons:** a click rolls your next attack. Right-click to pick another attack.
+- **Skill actions:** a click rolls with the slot's own skill. Right-click to roll it once with another of its skills.
 - **Clear it:** right-click a slot and choose **Remove from the bar**, or drag it off.
 
 ![Right-click a weapon to pick another attack](https://raw.githubusercontent.com/wiki/roileaf/pf2e-docker/images/attack-menu.png)
@@ -132,6 +133,10 @@ An NPC's passive abilities are listed too, and auras are tinted, with their radi
 
 ![The list of creatures for Recall Knowledge](https://raw.githubusercontent.com/wiki/roileaf/pf2e-docker/images/recall-list.png)
 
+With one creature targeted, the Recall Knowledge card in the chat marks each skill and Lore result against that creature's DCs: the usual DC, and the ones for broad and specific Lore. Pick a later attempt on the card to see how the same roll does against its higher DC, without rolling again. The GM also gets notes for Dubious Knowledge and Unmistakable Lore. Players see the DCs and the results only if the GM turns on **Dock: share the roll needed with players**. With several targets, a player character or no target, the card lists the totals.
+
+**Recall Knowledge card** in the [[Settings]] picks how the card looks to you. **Detailed** has a table each for skills and Lore. **Compact** puts the best result on top, with one short table. Results take PF2e's own colours for each degree of success.
+
 With PF2e Toolbelt's Hero Actions on, a character's hero actions have a group of their own here. See [Other Modules](Other-Modules#pf2e-toolbelt).
 
 ### Spells
@@ -153,6 +158,17 @@ The actions are sorted by what they are for: hinder a foe, get around, stay unse
 - **Show more** has what a fight seldom needs, what you hid, and what you are untrained in. Feint and Create a Diversion always show.
 - **Right-click** an action to pick another attack penalty or another skill for it, or to hide it.
 - **Drag** an action to move it within its group, onto another group's name, or onto the bar. Each character keeps their own order. **Put everything back** undoes your changes.
+- **Drag a skill from the right-click menu** onto the bar, such as Demoralize's "Stealth +3". That slot rolls the action with that skill.
+
+#### Roll an action with another skill
+
+Some feats let an action use another skill, such as a bard who Demoralizes with Performance. Right-click the action, choose **Roll with another skill…** and pick the skill. The character keeps it:
+
+- A click rolls the action with that skill, and the action shows that skill's bonus.
+- The action also shows under that skill's filter, and stays in its group even if the character is untrained in the skill.
+- Dragged to the bar, the slot rolls it with that skill too.
+
+The usual skill stays in the right-click menu. **Stop rolling with…** undoes it.
 
 **Skills tab: order** in the [[Settings]] sorts each group from A to Z.
 

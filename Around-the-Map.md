@@ -6,7 +6,21 @@ Drag the tracker, clock, dice tray or party frames to move them. Alt+double-clic
 
 Whoever acts now comes first, then everyone after them. A dashed line marks the next round. You see each creature's conditions, and the reactions of creatures you run.
 
-Each player can change how the tracker looks on their own screen, in the settings: token images or portraits, a see-through background (at 0 the names get a shadow to read on the map), whose turn it is highlighted, larger or both, and, for the GM, the turn buttons in a row or a column. See [[Settings]].
+Each player picks the tracker's look for their own screen with **Initiative ribbon: look**:
+
+| Look | What it is like |
+| --- | --- |
+| **Portrait plates** (the default) | The picture fills each card, with the initiative in its corner and the name, hit points and a health bar at its foot. The one acting now stands taller in a gold frame |
+| **Strip** | Round portraits in a panel |
+| **Refined strip** | The strip, with the one acting now laid out wide, and turns in a row by one side on a shared tint |
+| **Track** | Portraits threaded on a line, gold for the rest of this round |
+| **Banners** | Banners hang from a rod, longer the sooner they act |
+| **Spotlight** | A card for the one acting now, the rest small beside it |
+| **Carousel** | Framed portraits with their initiative and a name label |
+
+In every look but the strip, the one acting now also shows the next two effects or conditions to end, with the rounds left. When the turn changes, the cards glide to their new places, unless your system asks for less motion. PF2e Combater's action glyphs stay clickable in every look.
+
+Other settings: token images or portraits (plates look best with portraits), a see-through background (at 0 the names get a shadow to read on the map), whose turn it is highlighted, larger or both, and, for the GM, the turn buttons in a row or a column. See [[Settings]].
 
 Players read exact hit points only where they are allowed to. For others, a hurt creature shows a word: Scratched, Hurt, Bloodied or Near death. The GM can change these words: see [[For GMs|For-GMs]].
 
@@ -38,7 +52,22 @@ Frames moved to the lower half of the screen grow upward, with the first member 
 
 **Party frames: beside the dock** pins them to the dock's left edge, at the dock's size. When the dock is in the bottom-left corner, they go to its right, or on top of it if there's no room before the sidebar. They can't be dragged while pinned, so the lock is hidden.
 
+Click your own creature in the frames to put it in the dock, even when it has no token on this scene. It stays there until you select a token. Clicking your familiar or companion selects its token even when a vision or hiding module hides that token from you. Tokens the GM hid are left alone.
+
+A creature whose token is a video (`.webm`) or a wildcard image shows its portrait in the frames, the tracker and the GM's dock.
+
 For the GM, the frames step aside while the empty dock shows the party: see [[For GMs|For-GMs]].
+
+## Control groups
+
+As in strategy games, save the tokens you have selected as a group and select them again with one key.
+
+- **Ctrl+Shift+1 to 0:** save the selection as that group.
+- **Alt+Shift+1 to 0:** select that group. Press it twice quickly to go to it on the map as well.
+
+While no token is selected, the groups show as chips above the dock: their number, a name such as "Wolf ×3", and a line for how hurt they are. Click a chip to select its group. Right-click it to rename it, save the selection into it, or delete it.
+
+Each user has their own groups on each scene. Players can only group their own tokens. Change the keys in **Configure Controls**.
 
 ## Clock
 

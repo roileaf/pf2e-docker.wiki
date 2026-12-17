@@ -13,7 +13,7 @@ The settings call the initiative tracker the *initiative ribbon*.
 | **Dock** ↻ | Everyone | On | Show the dock at the bottom of the screen for everyone. Players can still hide it for themselves. |
 | **Show the dock** | You | On | Show the dock on this client when you select a token you own, or for your assigned character. |
 | **Dock size** | You | 1 (0.7 to 1.4) | Make the dock larger or smaller on this client. |
-| **Dock: where it sits** | You | Bottom middle | In the middle of the bottom edge, or in the bottom-left corner, with the players list moved up above it. |
+| **Dock: where it sits** | You | Bottom middle | In the middle of the bottom edge of the map you see, between the scene controls and the sidebar, or in the bottom-left corner, with the players list moved up above it. |
 | **Dock: stay open without a token** | You | Off | Keep the dock on screen when no token is selected, with your macros in it. Handy for a GM who has no creature of their own. |
 | **Colours** | You | Slate (blue-grey) | The look of the dock, the tracker and everything else from this module, on this client. Twelve to pick from: Slate, Charcoal, Crimson, Verdant, Midnight, Ember, Arcane, Glacier, Starfield, Abyssal, Parchment (light, for bright maps) and High contrast. |
 | **Dock bar** | You | On | Ten slots in the middle of the dock, filled to start with, and up to five pages of them. Drag anything onto a slot: a dock button, a macro, or something from a sheet, the sidebar or a compendium. Drag a slot off the bar to clear it. Number keys 1–0 use the slots, Alt+1–5 or the mouse wheel change the page. |
@@ -29,6 +29,7 @@ The settings call the initiative tracker the *initiative ribbon*.
 | **Dock: names on the bar** | You | Off | Every slot shows its name, on a wider and taller dock. Off, slots show a picture with the cost and the roll needed, and the name on hover; a slot whose picture doesn't tell it apart keeps its name. |
 | **Dock: where the info card opens** | You | Beside the dock, on the side with more room | The card about the spell, action or item you point at. Beside the dock it leaves the map in view, with the ranges shown there. Move the pointer straight to the card to scroll it or use its links. |
 | **Dock: pictures only** | You | Off | The slots are pictures with nothing written on them: no names, costs or rolls. Those show on hover, and an amber dot marks a slot you can't use now. |
+| **Recall Knowledge card** | You | Detailed | How the Recall Knowledge card in the chat looks to you. Detailed: a table each for skills and Lore. Compact: the best result on top, one short table, coloured results. |
 | **Dock: share the roll needed with players** | Everyone | Off | With a target, the bar shows the d20 roll that succeeds, worked out from its AC and DCs. The GM always sees it; turn this on to show it to players too. |
 | **Dock: NPC stat grades** | Everyone | On | Grades an NPC's AC, HP, Perception, saves, skills and Strikes from Terrible to Extreme for its level, for the GM. Needs the module pf2e See Simple Scale Statistics. |
 | **Dock: quick damage and healing** | Everyone | On | Click the HP number in the dock to deal damage or heal, with a damage type for immunities, weaknesses and resistances. |
@@ -47,8 +48,9 @@ The settings call the initiative tracker the *initiative ribbon*.
 | **Initiative ribbon: show GM encounter tools** | You | On | Show them on this computer. |
 | **Initiative ribbon** ↻ | Everyone | On | Turn order across the top of the screen during encounters. Players see health as a description for creatures they don't own. |
 | **Show the initiative ribbon** | You | On | Hide the initiative ribbon just for you. |
-| **Initiative ribbon: picture** | You | Token image | Each creature's token image, or its portrait. |
-| **Initiative ribbon: background** | You | 100 | How solid the ribbon's background is, from 0 (none, names get a shadow to read on the map) to 100. |
+| **Initiative ribbon: look** | You | Portrait plates | Portrait plates, Strip, Refined strip, Track, Banners, Spotlight or Carousel. See [[Around the Map|Around-the-Map]]. |
+| **Initiative ribbon: picture** | You | Token image | Each creature's token image, or its portrait. Plates look best with portraits. |
+| **Initiative ribbon: background** | You | 100 | How solid the ribbon's background is in every look, from 0 (none, names get a shadow to read on the map, and the round and buttons get small plates of their own) to 100. |
 | **Initiative ribbon: whose turn it is** | You | Highlighted | The creature acting now is highlighted, drawn larger, or both. |
 | **Initiative ribbon: turn buttons** | You | In a row | The GM's turn buttons beside the ribbon, in a row or in a column. |
 | **Show turn controls once** | You | On | Action glyphs and End turn are always in the dock. The initiative ribbon shows them only while neither the dock nor PF2e Combater's window does. |
