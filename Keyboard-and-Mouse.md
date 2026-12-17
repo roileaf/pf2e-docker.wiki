@@ -28,6 +28,8 @@ Change the keys in Foundry under **Configure Controls**, in the PF2e Docker sect
 | Other slot on the bar | Use it | Remove it |
 | Action in Skills | Roll it | Other ways to roll it, another skill, or hide it |
 | Hero action in Actions (PF2e Toolbelt) | Use it for a hero point | Use it, post it to the chat, or discard it |
+| Hand in Actions (PF2e Toolbelt) | Open the character's hero actions as cards | |
+| Card in the Give or Trade window (PF2e Toolbelt) | Pick it, or unpick it. Point at it to read the whole card | |
 | Control group chip | Select its tokens | Rename, save the selection into it, or delete it |
 | Page button beside the bar | Next page | The page before |
 | Mode tab on the top edge | Show that mode's bar | |
@@ -43,7 +45,7 @@ Change the keys in Foundry under **Configure Controls**, in the PF2e Docker sect
 | Consumable in Inventory | Use it | Move it |
 | Macro | Run it | Edit or remove it. Drag to reorder, or onto a slot |
 | Portrait | Open the sheet | Show its image to the players (GM) |
-| Party member in the GM's empty dock | Select their token and pan to it | |
+| Party member in the GM's empty dock | Select their token and pan to it | Open their card, or close it |
 | Hero point button on the party strip (GM) | Open the hero points popup | |
 | Hero button on a secret check result (GM) | Reroll that character's check with a hero point | |
 | Health state swatch (GM, settings) | Open its colours | |

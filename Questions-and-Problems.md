@@ -46,6 +46,10 @@ Click a glyph to spend an action and right-click to get one back. While PF2e Com
 
 Double-click the dock's handle, or Alt+double-click the tracker, party frames, clock or dice tray, to put it back.
 
+## Drawing or giving hero actions fails
+
+On Foundry 14, PF2e Toolbelt's Draw and Give could stop with "fromUuidSync was invoked on UUID 'Compendium.pf2e.journals…' which references an Embedded Document". Update to Docker 1.3.47 or later: it loads the Hero Point Deck when the game starts, so Toolbelt can name every card, for the GM and for players. Every client needs Docker turned on for this, since a player's draw can run on the GM's side.
+
 ## Something else
 
 [Open an issue](https://github.com/roileaf/pf2e-docker/issues). It helps to say:
