@@ -163,6 +163,19 @@ When a player uses [Counterspell](The-Dock#counterspell) from their dock, a smal
 
 The player sees which spell it is, but not its DC.
 
+## When a player makes a counteract check
+
+For [other counteract checks](The-Dock#counteract-checks), a window asks you about the effect the player picked.
+
+- **Rank and DC** are filled in where the dock can work them out: from the spell and its caster, or from the level of the effect or of the creature it came from. Check them, and change them if needed. Without a rank, use half its level, rounded up.
+- If the player picked something else, or can't tell where a condition comes from, the window helps you fill in the rest. The player isn't told the hidden source.
+- When several things are counteracted at once, you are asked about each. Those you decline are left out.
+- **Decline** ends it, and the player spends nothing.
+
+When it works, the card has a button for GMs that removes the effect from the creature. Suppressing an effect, or making a magic item mundane, is up to you.
+
+When something has to counteract a player's protection, the window asks for that effect's rank and modifier instead, and you roll. Without a modifier, use its DC − 10.
+
 ## Secret rolls
 
 Pick checks that only you see the result of. Open **Choose secret rolls** in the module's settings and tick saves, Perception, skills or single actions. A skill covers its actions.

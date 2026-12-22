@@ -153,6 +153,35 @@ With the Mythic Counterspell feat and a Mythic Point left, the same window has a
 
 This works from the dock, not from the character sheet. If you linked a macro to the feat with PF2e Toolbelt's Actionable, that macro runs instead.
 
+#### Counteract checks
+
+The dock walks you through any other counteract check too. A GM has to be online.
+
+1. Pick what to counteract, and on whom. Only what fits the spell, feat or item is listed, on you, your allies and anyone you target. For anything else, such as a magic item or an area of darkness, pick **Something else**.
+2. The GM confirms its rank and DC.
+3. The check is rolled. The card in the chat says whether it worked, and why. Only GMs see the DC.
+
+Closing a window, or the GM declining, costs nothing: when the window opens before the spell or feat is used, it is used only once the GM has answered.
+
+There are three ways to start:
+
+- **From the dock:** cast Dispel Magic, Cleanse Affliction, Clear Mind, Sound Body or Sure Footing, or use Break Curse or Cursebreaker.
+- **From the chat:** click **Counteract** on the card of a spell, feat or item that has such a check, such as Sever Magic, Mercy or Contagion Metabolizer.
+- **From the search:** press Ctrl+K and look for **Counteract check**. Use this for anything else, with your own rank and modifier.
+
+Good to know:
+
+- Your rank and modifier are filled in from the text of the feat or item. Where there is more than one way to roll, pick one, or enter **Another number**. The dock reads English text only; with translated compendiums, use the search.
+- Some feats and items counteract several things at once, such as Venom Purge. You roll one check for each, and can click one to leave it out.
+- For feats like Consume Magic, pick **What was just cast or used**, and the GM says which spell it was.
+- Clear Mind, Sound Body and Sure Footing suppress an effect they only just fail to counteract. The card says so.
+- At rank 2, Cleanse Affliction only lowers the affliction's stage, so it is cast without a check.
+- Other results, such as a lowered stage or a spell turned back on its caster, are yours to apply.
+
+##### When something must counteract you
+
+Guarded Thoughts, Prismatic Shield and the like work the other way round: the spell or effect has to counteract your protection. Click **Counteract check against this** on the card, or search for **Counteract check against you**. Check your rank and DC, and the GM rolls for it.
+
 ### Spells
 
 Click a spell to cast it. The diamonds are the slots you have left in that rank: click one to set how many remain, or right-click to spend one.
