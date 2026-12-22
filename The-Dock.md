@@ -139,6 +139,20 @@ With one creature targeted, the Recall Knowledge card in the chat marks each ski
 
 With PF2e Toolbelt's Hero Actions on, a character's hero actions have a group of their own here. See [Other Modules](Other-Modules#pf2e-toolbelt).
 
+#### Counterspell
+
+Click Counterspell in the dock when someone casts a spell you want to stop. A GM has to be online.
+
+1. The GM says which spell is being countered. Until they answer, you see that the dock is waiting.
+2. Pick what to spend. Only the slots and prepared spells that qualify are listed.
+3. Roll. The card in the chat says whether the spell is countered, and why.
+
+The slot and your reaction are spent when you roll. Closing a window, or the GM declining, costs nothing. Only GMs see the DC. A reroll with a Hero Point updates the result on the card.
+
+With the Mythic Counterspell feat and a Mythic Point left, the same window has a **Mythic Counterspell** button. It rolls with mythic proficiency and spends the point. The slot then has to be at least the spell's own rank.
+
+This works from the dock, not from the character sheet. If you linked a macro to the feat with PF2e Toolbelt's Actionable, that macro runs instead.
+
 ### Spells
 
 Click a spell to cast it. The diamonds are the slots you have left in that rank: click one to set how many remain, or right-click to spend one.

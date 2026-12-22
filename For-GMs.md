@@ -152,6 +152,17 @@ Click the mug tag on the clock to start downtime, and again to end it. The tag i
 - Names follow the PF2e system's own name visibility setting.
 - The roll needed against a target is yours alone, unless you turn on **Dock: share the roll needed with players**.
 
+## When a player counters a spell
+
+When a player uses [Counterspell](The-Dock#counterspell) from their dock, a small window asks you what is being countered. You can keep using the map while it is open.
+
+- Pick one of the spells cast lately. Its rank and the caster's spell DC are filled in, and you can change both.
+- Pick **Another spell** when it isn't listed, and type the rank and DC yourself. The player can then spend any slot.
+- **Allow any slot** lets the player spend slots that couldn't cast the same spell. The window tells you when they have a feat for that, such as Clever Counterspell.
+- **Allow** passes it on to the player, who picks what to spend and rolls. **Decline** costs them nothing.
+
+The player sees which spell it is, but not its DC.
+
 ## Secret rolls
 
 Pick checks that only you see the result of. Open **Choose secret rolls** in the module's settings and tick saves, Perception, skills or single actions. A skill covers its actions.
