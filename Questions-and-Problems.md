@@ -8,6 +8,10 @@
 
 Before 1.3.12, players who own each other's characters got a face for every one of them above the dock, which left the tabs too little room. Update to 1.3.13 or later: each player gets faces only for their own creatures, in a row of their own above the tabs, so the tab names keep their room. A tab name that still doesn't fit ends in "…".
 
+## I don't want the cards above the dock
+
+Close one with its cross: it stays in the chat. To stop them, turn off **Show saves, hits and turn reminders**. The GM can turn off **Saves, hits and turn reminders** for everyone.
+
 ## The number keys don't use the dock's slots
 
 If you turned off **Dock: Macros tab instead of Foundry's macro bar**, the number keys stay with Foundry's bar. Turn off **Dock: leave the number keys to Foundry's macro bar** to give them to the dock.

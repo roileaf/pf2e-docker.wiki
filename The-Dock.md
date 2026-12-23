@@ -113,8 +113,8 @@ A tab closes once you use something from it. You can turn that off in [[Settings
 | --- | --- |
 | Strikes | Attacks, damage and critical damage, range, and drawing, gripping and reloading. In Starfinder, area weapons with Area Fire and automatic weapons with Auto-Fire |
 | Actions | Your own actions, then the basic ones. For NPCs and familiars it is called Abilities, and also lists their passive abilities |
-| Spells | Spells with the slots, focus points or uses left, and rituals |
-| Inventory | Everything you carry, by where it is |
+| Spells | Spells with the slots, focus points or uses left, rituals, and the spells in your scrolls and wands |
+| Inventory | Everything you carry, by where it is, and Quick Alchemy |
 | Skills | What you can do with your skills, sorted by purpose, and the skills themselves |
 | Exploration | Exploration activities, outside encounters |
 | Macros | Your macro bar, all pages |
@@ -188,6 +188,21 @@ Click a spell to cast it. The diamonds are the slots you have left in that rank:
 
 ![The Spells tab](https://raw.githubusercontent.com/wiki/roileaf/pf2e-docker/images/spells.png)
 
+#### Scrolls and wands
+
+When there is more than one kind of thing to cast, the row under the window has **Spells**, **Rituals** and **Activations**. Activations lists the spells in your scrolls, wands and spell gems, with their rank, range, save or attack, and actions.
+
+![The Activations view, with two scrolls and a wand](https://raw.githubusercontent.com/wiki/roileaf/pf2e-docker/images/spells-activations.png)
+
+- Click a spell to cast it. The scroll is used up, or the wand's use for the day.
+- **Draw** means it isn't in your hand. The first click draws it for an action, and the next one casts it.
+- A wand you already used today is greyed out.
+- Something you haven't identified, or that is stowed away, isn't listed.
+
+#### Sustaining a spell
+
+On your turn, a card above the dock reminds you of the spells you are sustaining. See [Cards above the dock](Cards-above-the-Dock#spells-to-sustain).
+
 ### Skills
 
 The actions are sorted by what they are for: hinder a foe, get around, stay unseen, find out, talk, and heal and live. Each group has its own colour. Click an action to roll it.
@@ -224,6 +239,35 @@ If the GM shows you a button, it glows. If it's in another tab, or a filter hide
 Click an item to hold, wear, stow or drop it. Consumables are used with a click, so right-click those to move them. On your turn in a fight, moving gear takes its actions. The gem invests an item. Coins, Bulk and invested items are on top. An item's Bulk is a small badge on the corner of its picture.
 
 ![The Inventory tab](https://raw.githubusercontent.com/wiki/roileaf/pf2e-docker/images/3-dock-inventory.png)
+
+#### Give something to someone
+
+1. Open the item's menu, the same one that moves it, and choose **Give to…**
+
+   ![Give to… in an item's menu](https://raw.githubusercontent.com/wiki/roileaf/pf2e-docker/images/give-menu.png)
+
+2. Pick who gets it: another party member, or the party's stash.
+
+   ![Picking who gets the potion](https://raw.githubusercontent.com/wiki/roileaf/pf2e-docker/images/give-who.png)
+
+3. With more than one of it, say how many.
+
+If another player runs that character, they are asked to accept first. To give coins, click your coins at the top of the tab.
+
+#### Quick Alchemy
+
+A character who can use Quick Alchemy has a second view in this tab. Click **Quick Alchemy** in the row under the window.
+
+![Quick Alchemy, with bombs and elixirs from the formula book](https://raw.githubusercontent.com/wiki/roileaf/pf2e-docker/images/quick-alchemy.png)
+
+- The top line shows the versatile vials you have left, and the highest level you can make.
+- Click a formula to make the item. It uses a vial and an action.
+- **Quick Vial** costs no vial, and lasts until the end of your turn.
+- **Made** lists what you made here, ready to use. Bombs are thrown from the Strikes tab.
+- Items past their time say **Expired**, and **Remove expired** clears them away.
+- With Double Brew, **Second item** makes the next item part of the same action.
+
+An investigator's Quick Tincture is here too.
 
 ### Exploration
 

@@ -43,6 +43,9 @@ Change the keys in Foundry under **Configure Controls**, in the PF2e Docker sect
 | Ammunition on a weapon | Choose what to shoot | Unload it |
 | Speed | Switch movement type | |
 | Consumable in Inventory | Use it | Move it |
+| Coins in Inventory | Give some to someone | |
+| Face in the group view | Open that creature's own dock. Shift+click lets it go | Open its creature card |
+| Affliction (PF2e Afflictioner) | Read its stage, or ask for treatment | |
 | Macro | Run it | Edit or remove it. Drag to reorder, or onto a slot |
 | Portrait | Open the sheet | Show its image to the players (GM) |
 | Journal or page in Journals (GM) | Open it. Shift+click pins it | Open, show to players, pin or unpin, link to this scene, forget |

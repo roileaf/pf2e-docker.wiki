@@ -16,6 +16,8 @@ The settings call the initiative tracker the *initiative ribbon*.
 | **Dock: where it sits** | You | Bottom middle | In the middle of the bottom edge of the map you see, between the scene controls and the sidebar, or in the bottom-left corner, with the players list moved up above it. |
 | **Dock: stay open without a token** | You | Off | Keep the dock on screen when no token is selected, with your macros in it. Handy for a GM who has no creature of their own. |
 | **Colours** | You | Slate (blue-grey) | The look of the dock, the tracker and everything else from this module, on this client. Twelve to pick from: Slate, Charcoal, Crimson, Verdant, Midnight, Ember, Arcane, Glacier, Starfield, Abyssal, Parchment (light, for bright maps) and High contrast. |
+| **Dock: the party with nothing selected (GM)** | You | Portraits with AC, Perception and conditions | What the GM's dock shows about each party member while no token is selected. Cards add saves and the exploration activity, and are taller. Only portraits keeps to names and hit points. Whatever isn't written out shows on hover. |
+| **Dock: several creatures at once** | You | On | With two or more of your creatures selected, the dock shows them together, with damage, conditions, rolls and more for all of them. Off, it shows only the first. |
 | **Dock bar** | You | On | Ten slots in the middle of the dock, filled to start with, and up to five pages of them. Drag anything onto a slot: a dock button, a macro, or something from a sheet, the sidebar or a compendium. Drag a slot off the bar to clear it. Number keys 1–0 use the slots, Alt+1–5 or the mouse wheel change the page. |
 | **Dock: bar follows the mode** | You | On | Exploring, combat and downtime each have a bar of their own, five pages each. With this on, the bar changes to the mode's own when a fight starts or ends, or the GM starts downtime. With it off, it changes only when you click a mode tab on the dock's top edge. In a fight it is always the combat bar. |
 | **Hide Foundry's macro bar** | You | Off | Never show Foundry's macro bar, even with the dock closed. Your macros stay in the dock's Macros tab. |
@@ -40,6 +42,22 @@ The settings call the initiative tracker the *initiative ribbon*.
 | **Show ranges** | You | On | Show ranges on your dock's strikes, spells, actions and slots. |
 | **Spend actions automatically** | You | On | Using a strike, action, spell or item from the dock during an encounter spends its cost. Going past what the turn has shows a warning but is never blocked. On another creature's turn, uses take your reaction. |
 
+## Cards above the dock
+
+See [[Cards above the dock|Cards-above-the-Dock]].
+
+| Setting | For | Default | What it does |
+| --- | --- | --- | --- |
+| **Saves, hits and turn reminders** | Everyone | On | Show saves to roll, hits a raised shield can block, spells to sustain and what is left to do at the end of a turn above the dock. Saves PF2e Afflictioner asks for show there too. |
+| **Show saves, hits and turn reminders** | You | On | Show these cards on your screen. The rolls stay in the chat either way. |
+
+## Treat Wounds
+
+| Setting | For | Default | What it does |
+| --- | --- | --- | --- |
+| **Treat Wounds: show players their odds** | Everyone | On | The Treat Wounds and Battle Medicine window shows the chance of each outcome on every DC. Turn this off to keep the odds to the GM. |
+| **Treat Wounds: roll the healing dice myself** | You | Off | Treat Wounds and Battle Medicine leave the healing on a button in the chat card, for you to roll. Also a switch in their window. |
+
 ## Initiative tracker
 
 | Setting | For | Default | What it does |
@@ -53,6 +71,7 @@ The settings call the initiative tracker the *initiative ribbon*.
 | **Initiative ribbon: background** | You | 100 | How solid the ribbon's background is in every look, from 0 (none, names get a shadow to read on the map, and the round and buttons get small plates of their own) to 100. |
 | **Initiative ribbon: whose turn it is** | You | Highlighted | The creature acting now is highlighted, drawn larger, or both. |
 | **Initiative ribbon: turn buttons** | You | In a row | The GM's turn buttons beside the ribbon, in a row or in a column. |
+| **Encounters: players move only on their turn** | Everyone | Off | What happens when a player moves a token outside its turn. Warn: the move goes through, and the GM is told who moved what. Block: it doesn't move. Tokens with no part in the encounter move freely, and the GM can always move any token. |
 | **Show turn controls once** | You | On | Action glyphs and End turn are always in the dock. The initiative ribbon shows them only while neither the dock nor PF2e Combater's window does. |
 
 ## Creature card and hover tag
@@ -99,6 +118,8 @@ The settings call the initiative tracker the *initiative ribbon*.
 | **Dock instead of Combater's window** | You | On | While the dock is on screen, the window PF2e Combater opens by itself each turn is put away. One you open yourself stays. |
 | **Mark what works (PF2e Combater)** | Everyone | On | On its turn, the dock marks which strikes, spells and actions work from where the creature stands: a green dot when one can be used on an enemy, dimmed when it can't. Hover for the reason. Players see only what PF2e Combater lets them know. |
 | **Show what works** | You | On | Show PF2e Combater's marks on your dock's buttons. |
+| **Dock: RP Frame scenes** | Everyone | On | With RP Frame active, the dock shows its scene under the tabs: who speaks, the queue, and the buttons to join, ask to go next or hold on. RP Frame's own banner hides while the dock shows it. |
+| **Dock: show RP Frame scenes** | You | On | Show RP Frame's scene in your dock instead of its own banner. |
 | **Range on the map (Range Finder)** | Everyone | On | Resting the pointer on a strike, spell, action or slot shows its range on the map. Does nothing without Range Finder. |
 | **Show the range on the map** | You | On | Show the range on your map while you hover the dock. |
 | **Planned turn in the dock (PF2e Combater)** | Everyone | On | The turn planned in PF2e Combater shows as steps beside End turn. Hover a step to see its target, path or area, click to run or undo it, right-click for everything else. |

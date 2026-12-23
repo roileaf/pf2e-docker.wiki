@@ -14,6 +14,36 @@ With no token selected, your dock shows the party. Each member has the portrait 
 
 While your dock shows the party, the party frames step aside. They come back when you select a token.
 
+## Several creatures at once
+
+Select two or more of your creatures, and the dock shows all of them with their hit points. What you do here counts for everyone selected.
+
+![Four creatures selected](https://raw.githubusercontent.com/wiki/roileaf/pf2e-docker/images/gm-group.png)
+
+- **Damage** and **Heal**, with a damage type if you want one.
+- **+** adds a condition to everyone, or gives it for a set time. A small count shows when only some have it.
+- **Roll initiative** for those who haven't, adding them to the encounter if needed.
+- **Roll for each:** a check or save, with a DC or a DC by level if you like. All results are on one card, and yours are secret.
+- The eye hides or shows them, the skull marks them dead, the fist changes their side, and the lines beside it make them weak, normal or elite.
+
+Click a face for that creature's own dock, and **selected** to go back to the group. Right-click a face for its creature card, or Shift+click to let it go.
+
+Players who own several creatures get the same view, without the GM's buttons. To see only one creature, as before, turn off **Dock: several creatures at once**.
+
+## An NPC on your dock
+
+![An NPC on the GM's dock, with the buttons beside its name](https://raw.githubusercontent.com/wiki/roileaf/pf2e-docker/images/gm-intel-brain.png)
+
+The buttons beside its name are yours alone:
+
+- **Its side:** Enemy, Neutral or Ally. Click for the next one, Shift+click to go back. Its tokens follow.
+- **Its adjustment:** Normal, Elite or Weak, the same way.
+- **The brain**, with PF2e Combater: what the party knows about it. See [Intel from the dock](Other-Modules#intel-from-the-dock).
+
+## Saves for a whole group
+
+When a spell asks several creatures for a save, a card above your dock shows who has rolled. It rolls for all the NPCs with one click, and then gives each the right damage. See [Cards above the dock](Cards-above-the-Dock#what-the-gm-sees).
+
 ## Journals
 
 The **Journals** tab sits beside **Macros** on your dock, with or without a token selected. It is yours alone: players don't have it.

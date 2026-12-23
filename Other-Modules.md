@@ -3,6 +3,7 @@ None of these are needed. PF2e Docker notices them by itself.
 | Module | What it adds |
 | --- | --- |
 | PF2e Combater | Marks what works from where you stand. Adds the planned turn, Auto-fill, Delay and Ready, learned intel, and one shared action count |
+| PF2e Afflictioner | Poisons and diseases on the dock, with their stage and next save |
 | PF2e Visioner | Cover on the creature card, Take Cover through its preview, and its hidden-health rule |
 | PF2e Guarder | Guardian reactions in the tracker |
 | PF2e Workbench | Its Treat Wounds and Battle Medicine macro, for both from the dock |
@@ -31,6 +32,28 @@ Use PF2e Combater 3.7.0 or newer. The arrows in a step's menu and the tactic nee
 PF2e Combater's catalog also tells the dock which Strikes and Strides an action such as Sudden Charge includes. Without it, the dock reads the action's own text.
 
 While the dock is on screen, the window PF2e Combater opens by itself each turn is put away. One you open yourself stays. To get the window back, turn off **Dock instead of Combater's window**.
+
+### Intel from the dock
+
+With an NPC on the dock, the GM has a brain beside the info icon. It opens PF2e Combater's Intel window for that creature, in or out of a fight. Tick what the party has learned, for everyone or for one character.
+
+![PF2e Combater's Intel window, opened from the dock](https://raw.githubusercontent.com/wiki/roileaf/pf2e-docker/images/gm-intel-window.png)
+
+This needs PF2e Combater 3.14.0 or newer, with its Intel turned on.
+
+## PF2e Afflictioner
+
+The dock lists each poison and disease its creature has, with the stage and when the next save is due.
+
+![Giant Centipede Venom at stage 1, under the hit points](https://raw.githubusercontent.com/wiki/roileaf/pf2e-docker/images/affliction-row.png)
+
+Click one to read what the stage does. From there you can ask for treatment, and the GM can ask for the save early or open Afflictioner.
+
+The saves Afflictioner asks for show as a [card above the dock](Cards-above-the-Dock). Roll there, and reroll with a Hero Point if you need to.
+
+![The first save against Giant Centipede Venom](https://raw.githubusercontent.com/wiki/roileaf/pf2e-docker/images/affliction-save.png)
+
+Afflictioner keeps the rules, so its own settings still count: names it hides from players stay hidden, and a save it wants confirmed waits for the GM. If players reroll while saves need confirming, use Afflictioner 3.7.12 or newer.
 
 ## PF2e Workbench
 
