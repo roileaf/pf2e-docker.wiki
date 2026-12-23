@@ -32,6 +32,16 @@ Click a creature on the map, in the tracker or in the party frames, or your targ
 
 From the card you can target the creature, use Recall Knowledge or ping it. For someone dying, it shows when they die and the recovery DC, with First Aid one click away.
 
+### Target with a click
+
+The GM can turn on **Players target with a click**. A player who clicks a token they don't own on the map then targets it, and its card opens as usual.
+
+- Click it again and the card closes, but the target stays.
+- Shift+click adds a token to your targets, or takes it off. It doesn't open the card.
+- To read a card without changing your targets, open it from the tracker or the party frames.
+
+It is off by default, because each click replaces the player's targets. The GM's clicks always select, as before.
+
 ## Hover tag
 
 Point at a token for a small tag with its distance, its health and one thing that helps, such as a condition or the roll that hits it.

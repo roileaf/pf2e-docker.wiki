@@ -11,6 +11,7 @@ None of these are needed. PF2e Docker notices them by itself.
 | PF2e See Simple Scale Statistics | Grades an NPC's numbers from Terrible to Extreme, for the GM |
 | Calendaria | Its date, weather, season, moon, festivals and notes on the clock |
 | PF2e Toolbelt | Its Hero Actions on the Actions tab, with Docker's own windows to see, give and trade them |
+| Smart Target | Not needed for players to target with a click: turn on **Players target with a click** instead. If Smart Target already targets on every click (its mode is "always"), Docker leaves it to that module |
 
 ## PF2e Combater
 

@@ -63,6 +63,7 @@ The settings call the initiative tracker the *initiative ribbon*.
 | **Show the token hover tag** | You | On | Turn the hover tag off just for you. |
 | **Creature card** | Everyone | On | Clicking a creature on the map, in the initiative tracker or in the party frames opens a card with its distance, defenses and things to do with it. Players only see what they have learned. |
 | **Show the creature card** | You | On | Turn the card off just for you; clicks then only show and select tokens. |
+| **Players target with a click** | Everyone | Off | A player who clicks a token they don't own targets it, with or without the creature card. Shift-click adds it to their targets, or takes it off. Nothing changes for the GM. |
 
 ## Party frames
 

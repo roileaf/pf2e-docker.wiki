@@ -76,3 +76,12 @@ Shift+click a die to add it to a pool, then roll the pool together.
 | Shift+click | Targets it |
 | Double-click | Opens its sheet, if you own it |
 | Right-click | Targets it. For the GM in the tracker, opens Foundry's menu |
+
+## Clicks on a token, for players
+
+For tokens you don't own, once the GM turns on **Players target with a click**.
+
+| Do this | What happens |
+| --- | --- |
+| Click | Targets it and opens its card. Click again to close the card and keep the target |
+| Shift+click | Adds it to your targets, or takes it off |
