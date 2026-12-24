@@ -4,6 +4,7 @@ None of these are needed. PF2e Docker notices them by itself.
 | --- | --- |
 | PF2e Combater | Marks what works from where you stand. Adds the planned turn, Auto-fill, Delay and Ready, learned intel, and one shared action count |
 | PF2e Afflictioner | Poisons and diseases on the dock, with their stage and next save |
+| PF2e Hazarder | A hazard's status, successes and actions on the GM's dock |
 | PF2e Visioner | Cover on the creature card, Take Cover through its preview, and its hidden-health rule |
 | PF2e Guarder | Guardian reactions in the tracker |
 | PF2e Workbench | Its Treat Wounds and Battle Medicine macro, for both from the dock |
@@ -54,6 +55,10 @@ The saves Afflictioner asks for show as a [card above the dock](Cards-above-the-
 ![The first save against Giant Centipede Venom](https://raw.githubusercontent.com/wiki/roileaf/pf2e-docker/images/affliction-save.png)
 
 Afflictioner keeps the rules, so its own settings still count: names it hides from players stay hidden, and a save it wants confirmed waits for the GM. If players reroll while saves need confirming, use Afflictioner 3.7.12 or newer.
+
+## PF2e Hazarder
+
+The GM's dock for a hazard shows its status, the successes so far and its actions this turn, with buttons to trigger, undo, reset and edit its plan. Disable checks you ask players for are counted by themselves. See [Hazards](Hazards#with-pf2e-hazarder).
 
 ## PF2e Workbench
 

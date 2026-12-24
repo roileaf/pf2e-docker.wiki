@@ -40,9 +40,17 @@ The buttons beside its name are yours alone:
 - **Its adjustment:** Normal, Elite or Weak, the same way.
 - **The brain**, with PF2e Combater: what the party knows about it. See [Intel from the dock](Other-Modules#intel-from-the-dock).
 
+## A hazard on your dock
+
+Select a trap or haunt to see its defenses, routine and checks, and ask players to notice or disable it. See [[Hazards]].
+
 ## Saves for a whole group
 
 When a spell asks several creatures for a save, a card above your dock shows who has rolled. It rolls for all the NPCs with one click, and then gives each the right damage. See [Cards above the dock](Cards-above-the-Dock#what-the-gm-sees).
+
+## Loot after a fight
+
+When an encounter ends, a card lists what the defeated carried. Pick what the party finds, and the players take it from their own card. See [Loot](Cards-above-the-Dock#loot).
 
 ## Journals
 
@@ -96,6 +104,7 @@ PF2e Docker remembers your choice.
 | Hand | Opens the hero points popup. See [Hero points](#hero-points) |
 | Bed | Rest for the Night for the whole party. PF2e asks first |
 | **XP** | Opens the XP award. With milestones it says **Level up** |
+| Sack | Hands out loot from the selected chest or bodies. See [Loot](Cards-above-the-Dock#loot) |
 
 The results of a secret party check go to you alone. Each character has a row with their modifier, the d20 they rolled and their total. The total is filled green for a natural 20 and red for a natural 1.
 

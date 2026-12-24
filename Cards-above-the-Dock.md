@@ -70,6 +70,40 @@ On your turn, a card lists the spells you are sustaining.
 
 If you end your turn from the dock or the tracker with a spell not yet sustained, you are asked first. A spell you don't sustain ends with your turn. The dock knows about spells cast during the encounter.
 
+## Loot
+
+When an encounter ends, the GM gets a card with what the defeated creatures carried. This needs version 1.14.0 or newer.
+
+### Hand it out (GM)
+
+1. Click **Choose loot**.
+2. Untick what the party doesn't find. **Select all**, or the tick beside a creature's name, does several at once.
+3. Click **Show to players**.
+
+![The GM picks what the party finds](https://raw.githubusercontent.com/wiki/roileaf/pf2e-docker/images/loot-gm.png)
+
+You see what an unidentified item really is. The players don't.
+
+As items are taken, your card says who has them, and **Undo** puts one back. Closing your card puts the loot away for everyone: what nobody took stays on the bodies, and you can't undo from there any more.
+
+The sack in the [party strip](For-GMs#the-party-strip) does the same for a selected chest or body, or for every body on the scene when none is selected.
+
+### Take it (players)
+
+![What the players see](https://raw.githubusercontent.com/wiki/roileaf/pf2e-docker/images/loot-player.png)
+
+- **Take** gives the item to your character.
+- **Party stash** puts it in the party's inventory.
+- **Split evenly** shares the coins between the characters. What can't be split goes to the stash.
+
+The first to click gets it, and everyone sees who has what. A GM has to be online.
+
+![Seoni took the armor and the coins are split](https://raw.githubusercontent.com/wiki/roileaf/pf2e-docker/images/loot-taken.png)
+
+## Hazards
+
+The GM can ask you to notice or disable something. Click the button on the card to roll. See [[Hazards]].
+
 ## Afflictions
 
 With the module PF2e Afflictioner, the saves it asks for against poisons and diseases show as cards too. See [Other modules](Other-Modules#pf2e-afflictioner).

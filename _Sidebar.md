@@ -6,6 +6,7 @@
 - [[Around the map|Around-the-Map]]
 - [[Keyboard and mouse|Keyboard-and-Mouse]]
 - [[For GMs|For-GMs]]
+- [[Hazards]]
 - [[Settings]]
 - [[Other modules|Other-Modules]]
 - [[Questions and problems|Questions-and-Problems]]

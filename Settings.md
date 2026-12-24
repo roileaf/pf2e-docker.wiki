@@ -18,6 +18,7 @@ The settings call the initiative tracker the *initiative ribbon*.
 | **Colours** | You | Slate (blue-grey) | The look of the dock, the tracker and everything else from this module, on this client. Twelve to pick from: Slate, Charcoal, Crimson, Verdant, Midnight, Ember, Arcane, Glacier, Starfield, Abyssal, Parchment (light, for bright maps) and High contrast. |
 | **Dock: the party with nothing selected (GM)** | You | Portraits with AC, Perception and conditions | What the GM's dock shows about each party member while no token is selected. Cards add saves and the exploration activity, and are taller. Only portraits keeps to names and hit points. Whatever isn't written out shows on hover. |
 | **Dock: several creatures at once** | You | On | With two or more of your creatures selected, the dock shows them together, with damage, conditions, rolls and more for all of them. Off, it shows only the first. |
+| **Hazards on the dock** | Everyone | On | Selecting a hazard shows the GM its defenses, Strikes, reactions and routine, and the checks to notice and disable it, with a button to ask a player for each. See [[Hazards]]. |
 | **Dock bar** | You | On | Ten slots in the middle of the dock, filled to start with, and up to five pages of them. Drag anything onto a slot: a dock button, a macro, or something from a sheet, the sidebar or a compendium. Drag a slot off the bar to clear it. Number keys 1–0 use the slots, Alt+1–5 or the mouse wheel change the page. |
 | **Dock: bar follows the mode** | You | On | Exploring, combat and downtime each have a bar of their own, five pages each. With this on, the bar changes to the mode's own when a fight starts or ends, or the GM starts downtime. With it off, it changes only when you click a mode tab on the dock's top edge. In a fight it is always the combat bar. |
 | **Hide Foundry's macro bar** | You | Off | Never show Foundry's macro bar, even with the dock closed. Your macros stay in the dock's Macros tab. |
@@ -90,6 +91,7 @@ See [[Cards above the dock|Cards-above-the-Dock]].
 | --- | --- | --- | --- |
 | **Party frames: GM checks** | Everyone | On | For the GM: each member's AC, Perception, Stealth and Will, and the party strip: checks and saves for the whole party, secret or as a prompt in the chat, a DC, hero points, Rest for the Night and the XP award. |
 | **Party: levelling** | Everyone | Experience points | The party strip awards experience points, or, with milestones, takes members up a level. |
+| **Party: hand out loot** | Everyone | On | When an encounter ends, the GM picks what the party finds from the defeated, and the players take it, stash it or split the coins above the dock. The sack in the party strip does the same for a selected chest or body. |
 | **Party: award XP when a fight ends** | You | Off | For the GM: the XP award opens when an encounter ends, filled with what it was worth. |
 | **Party frames: show GM checks** | You | On | Show them on this computer. |
 | **Party frames** ↻ | Everyone | On | Each party member's HP and conditions in the top left. |
