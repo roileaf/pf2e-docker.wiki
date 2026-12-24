@@ -48,6 +48,27 @@ When an attack hits you while your shield is raised, and you can Shield Block, t
 
 **Shield Block** uses your reaction. Hold **Alt** as you click to leave the reaction uncounted. The other button takes the hit without blocking.
 
+## Damage (GM)
+
+When the damage of a Strike or a spell attack is rolled against a target, the GM gets a card to apply it. This needs version 1.14.0 or newer.
+
+![The damage card for the GM](https://raw.githubusercontent.com/wiki/roileaf/pf2e-docker/images/damage-gm.png)
+
+- The card shows the creature's hit points now and after.
+- **Apply** takes all of it, **Half** and **Double** what they say.
+- The numbers already count resistances, weaknesses, immunities and hardness. When a special rule could still change them, the card says so and shows the number as rolled.
+- **May Shield Block** means a player can still answer with their own card. Give them a moment first.
+
+After you apply it, **Undo** puts everything back. The card stays for 20 seconds; after that, use the undo button in the chat.
+
+![Damage applied, with Undo](https://raw.githubusercontent.com/wiki/roileaf/pf2e-docker/images/damage-undo.png)
+
+A bomb also lists every creature within 5 feet of the target, for the splash.
+
+![A bomb that also splashes](https://raw.githubusercontent.com/wiki/roileaf/pf2e-docker/images/damage-splash.png)
+
+Damage applied from the chat settles the card too. Spells with a save keep the card they have. To stop these cards, turn off **Damage card for the GM** in the [[Settings]].
+
 ## End of your turn
 
 When your turn ends, a card lists what is left to do:

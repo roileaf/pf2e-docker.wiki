@@ -51,6 +51,7 @@ See [[Cards above the dock|Cards-above-the-Dock]].
 | --- | --- | --- | --- |
 | **Saves, hits and turn reminders** | Everyone | On | Show saves to roll, hits a raised shield can block, spells to sustain and what is left to do at the end of a turn above the dock. Saves PF2e Afflictioner asks for show there too. |
 | **Show saves, hits and turn reminders** | You | On | Show these cards on your screen. The rolls stay in the chat either way. |
+| **Damage card for the GM** | Everyone | On | Show the GM a card to apply an attack's damage: full, half or double, with Undo. Needs the saves, hits and turn reminders. |
 
 ## Treat Wounds
 
