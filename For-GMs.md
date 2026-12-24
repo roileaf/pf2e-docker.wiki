@@ -105,7 +105,7 @@ PF2e Docker remembers your choice.
 | Bed | Rest for the Night for the whole party. PF2e asks first |
 | **XP** | Opens the XP award. With milestones it says **Level up** |
 | Sack | Hands out loot from the selected chest or bodies. See [Loot](Cards-above-the-Dock#loot) |
-| Tent | Calls a 10-minute break: everyone picks Treat Wounds, Repair, Refocus or something else, and the time passes once. See [10-minute break](Cards-above-the-Dock#10-minute-break) |
+| Tent | Calls a 10-minute break: everyone picks Treat Wounds, Repair, Identify, Refocus or something else, and the time passes once. See [10-minute break](Cards-above-the-Dock#10-minute-break) |
 
 The results of a secret party check go to you alone. Each character has a row with their modifier, the d20 they rolled and their total. The total is filled green for a natural 20 and red for a natural 1.
 

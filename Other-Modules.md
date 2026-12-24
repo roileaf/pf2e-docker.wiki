@@ -12,7 +12,7 @@ None of these are needed. PF2e Docker notices them by itself.
 | PF2e Dailies | Daily preparations from the dock |
 | PF2e See Simple Scale Statistics | Grades an NPC's numbers from Terrible to Extreme, for the GM |
 | Calendaria | Its date, weather, season, moon, festivals and notes on the clock |
-| PF2e Toolbelt | Its Hero Actions on the Actions tab, with Docker's own windows to see, give and trade them |
+| PF2e Toolbelt | Its Hero Actions on the Actions tab, with Docker's own windows to see, give and trade them. Its Identify tracker, from a 10-minute break |
 | Smart Target | Not needed for players to target with a click: turn on **Players target with a click** instead. If Smart Target already targets on every click (its mode is "always"), Docker leaves it to that module |
 
 ## PF2e Combater
@@ -72,6 +72,8 @@ With Calendaria on, the clock shows Calendaria's date and year, sunrise and suns
 With Calendaria's **sync clock with pause** on, the clock shows whether time is running: a green edge and a live dot while it runs, an amber edge and a pause mark while it is stopped.
 
 ## PF2e Toolbelt
+
+With Toolbelt's **Identify** turned on, the **Identify** button in a [10-minute break](Cards-above-the-Dock#identify-an-item) opens Toolbelt's tracker on that item.
 
 With Toolbelt's **Hero Actions** turned on, the Actions tab has a **Hero actions** group for a character. Each action they drew from the Hero Point Deck is a card there.
 

@@ -264,6 +264,7 @@ The card offers what would help right now:
 - **Treat Wounds**, when someone can be treated. It opens the Treat Wounds window.
 - **Repair**, when someone in the party carries something damaged. With several damaged items, you pick one. For another player's item, a GM has to be online.
 - **Refocus**, when you are missing Focus Points.
+- **Identify**, when the party carries something unidentified. See [Identify an item](#identify-an-item).
 - **Something else** is always there.
 
 ### Run the break (GM)
@@ -283,6 +284,30 @@ The card offers what would help right now:
 4. **Another 10 minutes** starts the next break. **Done** ends it.
 
 Closing the GM's card ends the break for everyone.
+
+### Identify an item
+
+This needs version 1.18.0 or newer.
+
+![Identify shows how many items are unidentified](https://raw.githubusercontent.com/wiki/roileaf/pf2e-docker/images/card-break-identify.png)
+
+1. The player picks **Identify**. With several unidentified items, they pick one. Their own come first, then the rest of the party's and the party stash.
+
+   ![What to identify](https://raw.githubusercontent.com/wiki/roileaf/pf2e-docker/images/card-identify-pick.png)
+
+2. Their card waits for the GM. **Do something else** takes the choice back.
+
+   ![The GM handles the check](https://raw.githubusercontent.com/wiki/roileaf/pf2e-docker/images/card-identify.png)
+
+3. The GM clicks **Identify** on that character's row. It opens the identify window for the item: PF2e Toolbelt's tracker when Toolbelt's Identify is on, PF2e's own window otherwise.
+
+   ![The Identify button on the GM's card](https://raw.githubusercontent.com/wiki/roileaf/pf2e-docker/images/card-identify-gm.png)
+
+4. When the GM marks the item identified, the player's card shows what it is.
+
+   ![The item is identified](https://raw.githubusercontent.com/wiki/roileaf/pf2e-docker/images/card-identify-done.png)
+
+Docker doesn't roll the check or tell the player how it went: the check is secret. After the break, the GM's card counts what is still unidentified.
 
 ## Hazards
 
