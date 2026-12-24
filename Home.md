@@ -6,7 +6,7 @@ PF2e Docker is a HUD for Pathfinder Second Edition and Starfinder Second Edition
 
 - [[Getting started|Getting-Started]]: install it and play your first turn
 - [[The dock|The-Dock]]: the bar, the tabs, actions, hit points and conditions
-- [[Cards above the dock|Cards-above-the-Dock]]: saves to roll, hits to block, spells to sustain, recovery checks, loot to take and the end of your turn
+- [[Cards above the dock|Cards-above-the-Dock]]: saves to roll, hits to block, spells to sustain, recovery checks, Escape, Aid, Ready, Repair, Refocus, 10-minute breaks, loot to take and the end of your turn
 - [[Around the map|Around-the-Map]]: initiative tracker, creature card, party frames, clock and dice
 - [[Keyboard and mouse|Keyboard-and-Mouse]]: every key and click in one place
 - [[For GMs|For-GMs]]: running encounters, the party strip, XP, secret checks, showing images, passing time

@@ -111,6 +111,62 @@ Undoing the damage moves them back. Healing doesn't.
 
 The GM can turn this off with **Move knocked-out characters in the initiative order** in the [[Settings]]. If PF2e Workbench is set to do this, the dock leaves it to Workbench.
 
+## Escape
+
+When your creature starts its turn grabbed, restrained or immobilized by someone, a card offers the ways out, the best first. This needs version 1.17.0 or newer.
+
+![The ways to Escape, best first](https://raw.githubusercontent.com/wiki/roileaf/pf2e-docker/images/card-escape.png)
+
+Click one to roll it. It takes an action and counts as an attack, so the next try has the multiple attack penalty.
+
+- **Success:** the condition is removed, with **Undo**.
+
+  ![Free, with Undo](https://raw.githubusercontent.com/wiki/roileaf/pf2e-docker/images/card-escape-free.png)
+
+- **Failure:** try again, or reroll with a Hero Point.
+
+  ![A failure, with another try or a reroll](https://raw.githubusercontent.com/wiki/roileaf/pf2e-docker/images/card-escape-again.png)
+
+- **Critical failure:** you can't Escape again until your next turn.
+
+When nothing says who holds the creature, the GM is asked. Pick the creature, or **Set a DC…**.
+
+![The GM says who is holding Seoni](https://raw.githubusercontent.com/wiki/roileaf/pf2e-docker/images/card-escape-gm.png)
+
+## Aid
+
+This needs version 1.17.0 or newer.
+
+1. On your turn, use **Aid** and pick whom to help. It spends an action. **Aid without preparing…** is for when the GM lets you skip that.
+
+   ![Picking whom to Aid](https://raw.githubusercontent.com/wiki/roileaf/pf2e-docker/images/card-aid-who.png)
+
+2. When that ally's turn starts, a card offers your best skills and a Strike. The boxes show what each number on the d20 gives.
+
+   ![Your reaction to Aid Valeros](https://raw.githubusercontent.com/wiki/roileaf/pf2e-docker/images/card-aid.png)
+
+3. Click one to roll it as your reaction. The bonus is added to the ally's next attack roll or skill check, then it is gone.
+
+   ![What the ally sees](https://raw.githubusercontent.com/wiki/roileaf/pf2e-docker/images/card-aid-ally.png)
+
+The DC is usually 15. The GM's card can change it and remind you.
+
+![The GM's card, with the DC](https://raw.githubusercontent.com/wiki/roileaf/pf2e-docker/images/card-aid-gm.png)
+
+## Ready
+
+This needs version 1.17.0 or newer.
+
+1. On your turn, use **Ready** and pick a Strike or another single action. It takes two actions and ends your turn. The numbers are the attack penalty the Strike keeps.
+
+   ![Picking what to Ready](https://raw.githubusercontent.com/wiki/roileaf/pf2e-docker/images/card-ready-pick.png)
+
+2. Say your trigger out loud. The card stays until you use the action as a reaction, let it go, or your next turn starts.
+
+   ![A readied Strike](https://raw.githubusercontent.com/wiki/roileaf/pf2e-docker/images/card-ready.png)
+
+With PF2e Combater, Ready opens Combater's window instead. See [Other modules](Other-Modules#pf2e-combater).
+
 ## End of your turn
 
 When your turn ends, a card lists what is left to do:
@@ -162,6 +218,71 @@ The sack in the [party strip](For-GMs#the-party-strip) does the same for a selec
 The first to click gets it, and everyone sees who has what. A GM has to be online.
 
 ![Seoni took the armor and the coins are split](https://raw.githubusercontent.com/wiki/roileaf/pf2e-docker/images/loot-taken.png)
+
+## Repair
+
+Outside encounters, a damaged item in your [Inventory tab](The-Dock#inventory) has a hammer. A broken shield also has **Repair** on the dock, in place of Raise. This needs version 1.17.0 or newer.
+
+![A broken shield in the inventory, with its hammer](https://raw.githubusercontent.com/wiki/roileaf/pf2e-docker/images/repair-item.png)
+
+Click it for a card with the item's Hit Points, the DC and what each number on the d20 does.
+
+![The card to repair a Steel Shield](https://raw.githubusercontent.com/wiki/roileaf/pf2e-docker/images/card-repair.png)
+
+Click **Crafting** to roll. The Hit Points go on by themselves, with **Undo**.
+
+![The shield is repaired](https://raw.githubusercontent.com/wiki/roileaf/pf2e-docker/images/card-repair-done.png)
+
+After a failure you can try again or reroll with a Hero Point. A critical failure damages the item: 2d6, less its Hardness.
+
+![A critical failure damages the shield](https://raw.githubusercontent.com/wiki/roileaf/pf2e-docker/images/card-repair-damaged.png)
+
+Repairing doesn't move the world's clock. The GM does that, or a [10-minute break](#10-minute-break) does.
+
+## Refocus
+
+Outside encounters, a **Refocus** button is under your Focus Points in the Spells tab while some are missing. This needs version 1.17.0 or newer.
+
+![Refocus, under the Focus Points](https://raw.githubusercontent.com/wiki/roileaf/pf2e-docker/images/refocus-button.png)
+
+One click gives one Focus Point back. The card has **Again** while more are missing, and **Undo**.
+
+![Seoni has 2 of 3 Focus Points](https://raw.githubusercontent.com/wiki/roileaf/pf2e-docker/images/card-refocus.png)
+
+Like Repair, it doesn't move the clock.
+
+## 10-minute break
+
+The GM can call a break for the whole party. Everyone picks what they do with it, and the clock moves once. This needs version 1.17.0 or newer.
+
+### Pick what you do (players)
+
+![What does Fumbus do?](https://raw.githubusercontent.com/wiki/roileaf/pf2e-docker/images/card-break.png)
+
+The card offers what would help right now:
+
+- **Treat Wounds**, when someone can be treated. It opens the Treat Wounds window.
+- **Repair**, when someone in the party carries something damaged. With several damaged items, you pick one. For another player's item, a GM has to be online.
+- **Refocus**, when you are missing Focus Points.
+- **Something else** is always there.
+
+### Run the break (GM)
+
+1. Click the tent in the [party strip](For-GMs#the-party-strip).
+
+   ![The tent in the party strip](https://raw.githubusercontent.com/wiki/roileaf/pf2e-docker/images/break-button.png)
+
+2. The card shows what each character does and how it went. **Remind** nudges a player. When no player is online for a character, you pick for them.
+
+   ![Everyone has chosen](https://raw.githubusercontent.com/wiki/roileaf/pf2e-docker/images/card-break-gm.png)
+
+3. Click **Pass 10 minutes**. The card then lists what is still missing.
+
+   ![What is still missing after the break](https://raw.githubusercontent.com/wiki/roileaf/pf2e-docker/images/card-break-over.png)
+
+4. **Another 10 minutes** starts the next break. **Done** ends it.
+
+Closing the GM's card ends the break for everyone.
 
 ## Hazards
 

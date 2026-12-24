@@ -203,6 +203,10 @@ When there is more than one kind of thing to cast, the row under the window has 
 
 On your turn, a card above the dock reminds you of the spells you are sustaining. See [Cards above the dock](Cards-above-the-Dock#spells-to-sustain).
 
+#### Refocus
+
+Outside encounters, **Refocus** under your Focus Points gives one back. See [Refocus](Cards-above-the-Dock#refocus).
+
 ### Skills
 
 The actions are sorted by what they are for: hinder a foe, get around, stay unseen, find out, talk, and heal and live. Each group has its own colour. Click an action to roll it.
@@ -239,6 +243,16 @@ If the GM shows you a button, it glows. If it's in another tab, or a filter hide
 Click an item to hold, wear, stow or drop it. Consumables are used with a click, so right-click those to move them. On your turn in a fight, moving gear takes its actions. The gem invests an item. Coins, Bulk and invested items are on top. An item's Bulk is a small badge on the corner of its picture.
 
 ![The Inventory tab](https://raw.githubusercontent.com/wiki/roileaf/pf2e-docker/images/3-dock-inventory.png)
+
+#### Find an item
+
+Type part of a name in **Find an item**, or click an icon beside it to show one kind: weapons, armor and shields, consumables, scrolls and wands, or what isn't identified yet. Only the kinds you carry have an icon, and the box shows once you carry 8 things or more. This needs version 1.17.0 or newer.
+
+![Finding both staffs](https://raw.githubusercontent.com/wiki/roileaf/pf2e-docker/images/inventory-find.png)
+
+#### Repair something
+
+Outside encounters, a damaged item has a hammer. See [Repair](Cards-above-the-Dock#repair).
 
 #### Give something to someone
 

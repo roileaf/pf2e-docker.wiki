@@ -27,6 +27,7 @@ Use PF2e Combater 3.7.0 or newer. The arrows in a step's menu and the tactic nee
 - The knight beside **Auto-fill** is the creature's tactic, such as Boss, Brute or Healer. Click it to change how Auto-fill plans. Beside a long plan only the knight shows.
 - With PF2e Combater's own setting **Auto-fill at turn start** on, the plan is there by itself when your turn starts. Each person turns that on for themselves.
 - The arrow on **End turn** has Delay and Ready.
+- With 3.16.0 or newer, an action you Ready in Combater's window gets a [card above the dock](Cards-above-the-Dock#ready), and Aid prepared in either module shows in both. With an older version, the readied action stays in Combater's window, and Aid prepared in one module doesn't show in the other.
 
 ![Delay and Ready beside End turn](https://raw.githubusercontent.com/wiki/roileaf/pf2e-docker/images/delay-ready.png)
 

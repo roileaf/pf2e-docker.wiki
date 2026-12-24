@@ -32,6 +32,20 @@ Click a creature on the map, in the tracker or in the party frames, or your targ
 
 From the card you can target the creature, use Recall Knowledge or ping it. For someone dying, it shows when they die and the recovery DC, with First Aid one click away.
 
+### Off-guard and flanking
+
+When the creature is off-guard to you, the card says why: the ally you flank it with, or the condition. This needs version 1.17.0 or newer.
+
+![Off-guard, flanked with Valeros, as the GM sees it](https://raw.githubusercontent.com/wiki/roileaf/pf2e-docker/images/creature-off-guard.png)
+
+When it isn't, the card says how far the nearest flanking place is.
+
+![Flank with Valeros, 20 feet away](https://raw.githubusercontent.com/wiki/roileaf/pf2e-docker/images/creature-flank.png)
+
+**Show where** marks that place on the map.
+
+![The flanking place, marked on the map](https://raw.githubusercontent.com/wiki/roileaf/pf2e-docker/images/flank-where.png)
+
 ### Target with a click
 
 The GM can turn on **Players target with a click**. A player who clicks a token they don't own on the map then targets it, and its card opens as usual.

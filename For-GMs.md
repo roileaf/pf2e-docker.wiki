@@ -105,6 +105,7 @@ PF2e Docker remembers your choice.
 | Bed | Rest for the Night for the whole party. PF2e asks first |
 | **XP** | Opens the XP award. With milestones it says **Level up** |
 | Sack | Hands out loot from the selected chest or bodies. See [Loot](Cards-above-the-Dock#loot) |
+| Tent | Calls a 10-minute break: everyone picks Treat Wounds, Repair, Refocus or something else, and the time passes once. See [10-minute break](Cards-above-the-Dock#10-minute-break) |
 
 The results of a secret party check go to you alone. Each character has a row with their modifier, the d20 they rolled and their total. The total is filled green for a natural 20 and red for a natural 1.
 
@@ -176,7 +177,7 @@ Select a creature, right-click its portrait on the dock and choose **Portrait** 
 
 ## The clock
 
-Outside encounters, the clock has buttons that pass 10 minutes, 1 hour, 8 hours or 1 day. Right-click one to go back.
+Outside encounters, the clock has buttons that pass 10 minutes, 1 hour, 8 hours or 1 day. Right-click one to go back. To let everyone do something with 10 minutes, call a [10-minute break](Cards-above-the-Dock#10-minute-break) instead.
 
 Click the time to set it. Type a time such as `14:30` or `2:30 pm` and press Enter. It goes forward to the next such time.
 
