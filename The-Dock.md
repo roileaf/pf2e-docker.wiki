@@ -309,4 +309,8 @@ With no token selected the dock closes, unless **Dock: stay open without a token
 
 **Colours** in the settings offers Slate, which is blue-grey, and Charcoal, a plain grey.
 
+**Frosted glass** lets the map show through, blurred. It is off at first, and each person chooses for themselves. This needs version 1.14.0 or newer.
+
+![The dock with frosted glass](https://raw.githubusercontent.com/wiki/roileaf/pf2e-docker/images/frosted-glass.png)
+
 ![The dock in Charcoal](https://raw.githubusercontent.com/wiki/roileaf/pf2e-docker/images/10-dock-charcoal.png)
