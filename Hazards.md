@@ -59,4 +59,4 @@ A roll you **Ask** for counts in Hazarder by itself. The **+** counts a success 
 
 With several GMs, only one runs the hazards at a time. For the others these buttons are greyed out.
 
-This works best with PF2e Hazarder 0.1.10 or newer. Older versions don't show the actions, or the successes before the hazard is started.
+This works best with PF2e Hazarder 1.0.0 or newer. Older versions don't show the actions, or the successes before the hazard is started.
