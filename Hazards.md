@@ -6,7 +6,7 @@ This needs version 1.14.0 or newer. To turn it off, see **Hazards on the dock** 
 
 - **On the left** are its hit points, AC, saves, Hardness (Hard), Broken Threshold (BT) and Stealth DC. A hazard without hit points shows only its Stealth DC. Click the hit points to deal damage or heal, and a save to roll it.
 - The **eye** hides the token from players or shows it. Point at the **shield** for immunities, weaknesses and resistances.
-- **In the middle** are its Strikes and other abilities. With two or more targets, a Strike also has a button that attacks each of them in turn.
+- **In the middle** are its Strikes and other abilities. With two or more targets, a Strike also has a button that attacks each of them in turn. A hazard without any shows **Notice** and the buttons there instead.
 - **On the right** are its reactions and free actions.
 - **Routine** is what a complex hazard does on its turn. The rolls in the text work as they do on the sheet.
 - **Notice** and **Disable** list the checks, each with its DC and the proficiency it needs.
