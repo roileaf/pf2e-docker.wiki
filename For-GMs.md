@@ -12,6 +12,10 @@ A crossed-out signature on a portrait in the tracker, and beside the name on the
 
 With no token selected, your dock shows the party. Each member has the portrait from their character sheet (their token image when the sheet only has a stand-in), their first name and their hit points. A member whose hit points aren't shown gets an edge in their health's colour instead. Click one to select their token and pan to it. Right-click one for their card, the same one as clicking them in the tracker; right-click again to close it. That works for members with no token on the scene too. A member who isn't on this scene is dimmed: click them to show them on the dock until you select a token.
 
+Point at a portrait for what isn't written under it: the saves, the exploration activity and the conditions by name.
+
+![Pointing at Seoni's portrait](https://raw.githubusercontent.com/wiki/roileaf/pf2e-docker/images/party-hover.png)
+
 While your dock shows the party, the party frames step aside. They come back when you select a token.
 
 ## Several creatures at once

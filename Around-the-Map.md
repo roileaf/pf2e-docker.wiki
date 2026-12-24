@@ -30,6 +30,16 @@ Players read exact hit points only where they are allowed to. For others, a hurt
 
 Click a creature on the map, in the tracker or in the party frames, or your target on the dock. Its card shows its distance, its cover, its conditions and its defenses. Players see **?** for what their character hasn't learned.
 
+### Conditions and effects
+
+The card lists the creature's conditions, and its effects: spells, stances, auras and afflictions, with the time they have left. Point at one with an info icon to read its rules text. This needs version 1.19.0 or newer.
+
+![Pointing at Sickened on a creature's card](https://raw.githubusercontent.com/wiki/roileaf/pf2e-docker/images/creature-effects.png)
+
+On a creature they can't open, players see only the effects its token shows, never an unidentified one, and without the rules text of effects.
+
+### What you can do
+
 From the card you can target the creature, use Recall Knowledge or ping it. For someone dying, it shows when they die and the recovery DC, with First Aid one click away.
 
 ### Off-guard and flanking

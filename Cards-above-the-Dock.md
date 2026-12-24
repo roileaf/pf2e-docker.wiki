@@ -10,13 +10,17 @@ When a spell or ability asks your creature for a save, the card says what it is,
 
    ![A Fireball asks a player for a Reflex save](https://raw.githubusercontent.com/wiki/roileaf/pf2e-docker/images/card-save-player.png)
 
-2. The card shows your result and waits for the damage roll. If you want another try, click **Hero Point reroll**. A mythic character spends a Mythic Point instead. The new roll stands, even if it is worse.
+2. The card shows your result and waits for the damage roll. If you want another try, click **Hero Point reroll**. A mythic character spends a Mythic Point instead. The new roll stands, even if it is worse. A rerolled result is marked with a small icon, on your card and the GM's.
 
    ![The result, with a Hero Point reroll](https://raw.githubusercontent.com/wiki/roileaf/pf2e-docker/images/card-reroll.png)
 
 3. Once the damage is rolled, one button takes the right share for your result: all of it, half, double or none.
 
    ![Taking half the damage after a success](https://raw.githubusercontent.com/wiki/roileaf/pf2e-docker/images/card-take.png)
+
+4. If your result gives conditions, the card has a button for each, with how long it lasts. See [Conditions](#conditions).
+
+   ![A critical failure against Fear: reroll, or take Frightened 3 and Fleeing](https://raw.githubusercontent.com/wiki/roileaf/pf2e-docker/images/card-save-conditions.png)
 
 The number on the button is before your resistances and weaknesses. They count when you take the damage.
 
@@ -30,9 +34,31 @@ The GM's card lists everyone the effect asks, and who still has to roll.
 
 - **Roll for NPCs** rolls for all the NPCs at once.
 - **Remind**, with a player's name, nudges someone who hasn't rolled yet: their card comes back up.
-- **Damage NPCs** gives each NPC that rolled the damage its save leaves.
 
-![Every NPC has rolled, and Damage NPCs is ready](https://raw.githubusercontent.com/wiki/roileaf/pf2e-docker/images/card-save-gm-after.png)
+Once everyone has saved, the card finishes the job. This needs version 1.19.0 or newer.
+
+- **Roll damage** rolls the damage of the spell or ability. When an ability lists several damage rolls, pick one in the chat instead.
+
+![Everyone has saved against Constrict](https://raw.githubusercontent.com/wiki/roileaf/pf2e-docker/images/card-save-gm-roll.png)
+
+- **Take**, beside each creature, gives it the damage its save leaves. You can click it for players' characters too. Whoever clicks first, you or the player, settles it for both.
+- **Apply to all** gives everyone their damage and conditions at once. **Apply to NPCs** leaves the players' characters to their players.
+
+![The damage is rolled, and each creature can take its share](https://raw.githubusercontent.com/wiki/roileaf/pf2e-docker/images/card-save-gm-take.png)
+
+- The round arrow undoes what a creature got from the card: its damage and its conditions.
+
+### Conditions
+
+The card reads the spell or ability and offers each creature the conditions of the result it rolled. Nothing is given until someone clicks.
+
+![Fear: each creature gets the conditions of its own result](https://raw.githubusercontent.com/wiki/roileaf/pf2e-docker/images/card-save-gm-conditions.png)
+
+- A condition with a simple duration, such as "for 1 round", ends by itself. Any other stays until you remove it.
+- A creature that already has the condition at that value or higher keeps what it has.
+- When the text leaves a choice, or isn't clear, there is no button. Read the description and add the condition yourself.
+
+![Everyone has their condition, and each can be undone](https://raw.githubusercontent.com/wiki/roileaf/pf2e-docker/images/card-save-gm-done.png)
 
 ### Area spells
 
