@@ -2,7 +2,7 @@ Select a hazard's token as GM, and your dock shows how to run it: what it does, 
 
 This needs version 1.14.0 or newer. To turn it off, see **Hazards on the dock** in [[Settings]].
 
-![A Poisoned Dart Gallery on the GM's dock](https://raw.githubusercontent.com/wiki/roileaf/pf2e-docker/images/hazard-dock.png)
+![A Spinning Blade Pillar on the GM's dock](https://raw.githubusercontent.com/wiki/roileaf/pf2e-docker/images/hazard-dock.png)
 
 - **On the left** are its hit points, AC, saves, Hardness (Hard), Broken Threshold (BT) and Stealth DC. A hazard without hit points shows only its Stealth DC. Click the hit points to deal damage or heal, and a save to roll it.
 - The **eye** hides the token from players or shows it. Point at the **shield** for immunities, weaknesses and resistances.
@@ -37,21 +37,40 @@ When they succeed, your card has **Reveal token**.
 
 While the token is hidden, the player's card says "the hazard" instead of its name.
 
-When they succeed, your card has **Mark disabled**. That greys out the hazard on your dock and leaves the token alone. **Not disabled** takes it back.
+When they succeed at a hazard that takes one success, your card has **Mark disabled**. That greys out the hazard on your dock and leaves the token alone. **Not disabled** takes it back.
 
 ![Fumbus disabled the trap](https://raw.githubusercontent.com/wiki/roileaf/pf2e-docker/images/hazard-disable.png)
 
 A few hazards describe their check in words, without a roll link. The dock then shows the text without an **Ask** button.
 
+### Counting successes
+
+Many hazards take more than one success to disable. The dots beside **Disable** keep count of them. This needs version 1.15.0 or newer, and no other module.
+
+![A Mushroom Ring with all three successes](https://raw.githubusercontent.com/wiki/roileaf/pf2e-docker/images/hazard-count.png)
+
+- **Click a dot** to fill up to it. Click the last filled one to take it back.
+- **How many it takes** is read from the hazard's text. When the text doesn't say, it is one. Click the numbers beside the dots, such as 0/3, to change it.
+- When any check counts, all share one row of dots. When each check takes a number of its own, each has its own dots.
+- **Mark disabled** turns green when the dots are full. The hazard isn't disabled until you click it.
+
+When a character you asked succeeds, your card has **Count success**, or **Count 2 successes** for a critical success. Nothing is counted until you click it. Once the dots are full, the card has **Mark disabled** instead.
+
+![Seoni's critical success counts as two](https://raw.githubusercontent.com/wiki/roileaf/pf2e-docker/images/hazard-count-card.png)
+
+If the player rerolls after you counted, correct the dots yourself.
+
+Each token keeps its own count, so two copies of the same trap are counted apart. With PF2e Hazarder, that module keeps the count instead.
+
 ## With PF2e Hazarder
 
-With the module PF2e Hazarder, the dock also shows what it keeps track of. You don't have to start the hazard there first.
+Everything above works without any other module. With the module PF2e Hazarder, the dock also shows what it keeps track of. You don't have to start the hazard there first.
 
 ![The hazard's turn, with PF2e Hazarder](https://raw.githubusercontent.com/wiki/roileaf/pf2e-docker/images/hazard-turn.png)
 
 - **Where it stands:** armed, triggered, active or disabled, with **Trigger**, **Undo**, **Reset** and **Edit plan**.
 - **Its actions this turn**, beside the routine. Click one to spend it or give it back.
-- **Its successes so far**, when disabling it takes more than one. Checks that count toward the same total show the same dots.
+- **Its successes so far**, when disabling it takes more than one. They replace the dots you click. Checks that count toward the same total show the same dots.
 
 ![A haunt that takes three successes, with one so far](https://raw.githubusercontent.com/wiki/roileaf/pf2e-docker/images/hazard-successes.png)
 
