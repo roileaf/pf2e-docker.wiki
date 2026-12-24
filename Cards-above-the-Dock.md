@@ -103,6 +103,14 @@ If the character dies, **Undo** takes it back for 20 seconds.
 
 If no player is online for the character, the GM gets the player's card. NPCs don't get one.
 
+### Place in the initiative order
+
+When a character is reduced to 0 Hit Points, they move to directly before the creature whose turn it is, as the rules say. Everyone gets a turn to help before the first recovery check. On their own turn, they stay where they are.
+
+Undoing the damage moves them back. Healing doesn't.
+
+The GM can turn this off with **Move knocked-out characters in the initiative order** in the [[Settings]]. If PF2e Workbench is set to do this, the dock leaves it to Workbench.
+
 ## End of your turn
 
 When your turn ends, a card lists what is left to do:

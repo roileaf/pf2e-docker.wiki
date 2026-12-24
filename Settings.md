@@ -51,9 +51,10 @@ See [[Cards above the dock|Cards-above-the-Dock]].
 
 | Setting | For | Default | What it does |
 | --- | --- | --- | --- |
-| **Saves, hits and turn reminders** | Everyone | On | Show saves to roll, hits a raised shield can block, spells to sustain and what is left to do at the end of a turn above the dock. Saves PF2e Afflictioner asks for show there too. |
+| **Saves, hits and turn reminders** | Everyone | On | Show saves to roll, hits a raised shield can block, spells to sustain, a dying character's recovery check and what is left to do at the end of a turn above the dock. Saves PF2e Afflictioner asks for show there too. |
 | **Show saves, hits and turn reminders** | You | On | Show these cards on your screen. The rolls stay in the chat either way. |
 | **Damage card for the GM** | Everyone | On | Show the GM a card to apply an attack's damage: full, half or double, with Undo. Needs the saves, hits and turn reminders. |
+| **Move knocked-out characters in the initiative order** | Everyone | On | A character reduced to 0 Hit Points moves to directly before the creature whose turn it is. Undoing the damage moves them back. Left to PF2e Workbench when that does it. Needs version 1.16.0 or newer. |
 
 ## Treat Wounds
 
