@@ -23,7 +23,7 @@ This needs version 1.14.0 or newer. To turn it off, see **Hazards on the dock** 
 
 3. Your card shows who you are waiting for, then the result. **Roll for them** rolls it yourself. Closing your card before the roll takes the question back.
 
-You can ask someone without the needed proficiency too, for when the player wants to try anyway. The list says what they are missing.
+You can ask someone without the needed proficiency too, for when the player wants to try anyway. They are dimmed, under a line that says what they need.
 
 ### Noticing it
 
