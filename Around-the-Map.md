@@ -30,6 +30,10 @@ Players read exact hit points only where they are allowed to. For others, a hurt
 
 Click a creature on the map, in the tracker or in the party frames, or your target on the dock. Its card shows its distance, its cover, its conditions and its defenses. Players see **?** for what their character hasn't learned.
 
+Or point at a creature on the map, in the tracker or in the party frames and press **Alt+C**. Press it again to close the card. With nothing pointed at, it opens for the creature on your dock.
+
+A GM's click on a token selects it instead of opening its card. Use Alt+C there, or the card button on the dock, left of the info icon. Both need version 1.19.2 or newer.
+
 ### Conditions and effects
 
 The card lists the creature's conditions, and its effects: spells, stances, auras and afflictions, with the time they have left. Point at one with an info icon to read its rules text. This needs version 1.19.0 or newer.

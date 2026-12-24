@@ -6,6 +6,7 @@
 | Alt+1 to Alt+5 | Show that page of the bar |
 | Shift+1 to Shift+4 | Use that button in the dock's side panel, such as a reaction |
 | Ctrl+K | Search |
+| Alt+C | Open the creature card of the creature you point at, or of the one on your dock. Again: close it |
 | Alt+L (GM) | Make the dock button you point at glow for the players |
 | Alt+D | Go to the dock. Again: the tracker, then the party frames |
 | Ctrl+Shift+1 to 0 | Save the selected tokens as that [control group](Around-the-Map#control-groups) |
@@ -47,6 +48,7 @@ Change the keys in Foundry under **Configure Controls**, in the PF2e Docker sect
 | Face in the group view | Open that creature's own dock. Shift+click lets it go | Open its creature card |
 | Affliction (PF2e Afflictioner) | Read its stage, or ask for treatment | |
 | Macro | Run it | Edit or remove it. Drag to reorder, or onto a slot |
+| Card button (GM) | Open or close the creature card of the creature on the dock | |
 | Portrait | Open the sheet | Show its image to the players (GM) |
 | Journal or page in Journals (GM) | Open it. Shift+click pins it | Open, show to players, pin or unpin, link to this scene, forget |
 | Party member in the GM's empty dock | Select their token and pan to it | Open their card, or close it |
