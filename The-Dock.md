@@ -14,7 +14,7 @@ Click the hit points to change them. Type what you would say:
 | `+12` | Heals 12 |
 | `=40` | Sets hit points to 40 |
 
-Pick a damage type to count weaknesses, resistances and immunities. While you are dying, the dock has your recovery check.
+Pick a damage type to count weaknesses, resistances and immunities. While you are dying, the dock has your recovery check, and in an encounter a [card](Cards-above-the-Dock#dying) asks for it on your turn.
 
 ![The box that opens when you click the hit points](https://raw.githubusercontent.com/wiki/roileaf/pf2e-docker/images/hit-points.png)
 

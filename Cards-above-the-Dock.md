@@ -69,6 +69,40 @@ A bomb also lists every creature within 5 feet of the target, for the splash.
 
 Damage applied from the chat settles the card too. Spells with a save keep the card they have. To stop these cards, turn off **Damage card for the GM** in the [[Settings]].
 
+## Dying
+
+When your character starts its turn dying, a card asks for the recovery check. This needs version 1.16.0 or newer, and an encounter that has started.
+
+![The recovery check, with what each roll would do](https://raw.githubusercontent.com/wiki/roileaf/pf2e-docker/images/card-dying.png)
+
+The boxes show what each number on the d20 would do. They count your Doomed value and anything that changes the DC.
+
+- **Roll recovery** rolls the check, and your dying value changes with it.
+- **Stabilize** spends all your Hero Points. You are no longer dying, stay unconscious at 0 Hit Points, and your Wounded value doesn't go up.
+
+If you fail and still have Hero Points, nothing changes until you choose:
+
+![A failure, with Hero Points left](https://raw.githubusercontent.com/wiki/roileaf/pf2e-docker/images/card-dying-held.png)
+
+- **Reroll** spends 1 Hero Point. The new roll stands, even if it is worse.
+- **Stabilize** still works.
+- **Take** accepts the result.
+
+When a check ends your dying, you stay unconscious at 0 Hit Points and your Wounded value goes up by 1.
+
+### What the GM sees
+
+![The GM's card for a dying character](https://raw.githubusercontent.com/wiki/roileaf/pf2e-docker/images/card-dying-gm.png)
+
+- **Remind** nudges the player: their card comes back up.
+- **Roll for them** rolls the check yourself.
+
+If the character dies, **Undo** takes it back for 20 seconds.
+
+![A character has died, with Undo](https://raw.githubusercontent.com/wiki/roileaf/pf2e-docker/images/card-dying-dead.png)
+
+If no player is online for the character, the GM gets the player's card. NPCs don't get one.
+
 ## End of your turn
 
 When your turn ends, a card lists what is left to do:
