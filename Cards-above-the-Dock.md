@@ -2,6 +2,32 @@ When something needs an answer from you, a card shows above the dock: a save to 
 
 The cards need version 1.13.0 or newer. The GM can turn them off for everyone, and you can turn them off for yourself: see [[Settings]].
 
+## Roll initiative
+
+When a fight starts, each player gets a card to roll initiative. This needs version 1.20.0 or newer.
+
+![Seoni was avoiding notice, and Fumbus scouts](https://raw.githubusercontent.com/wiki/roileaf/pf2e-docker/images/card-initiative.png)
+
+- **Stealth** is picked for a character who was avoiding notice. Everyone else starts with their usual skill, mostly Perception.
+- **Another skill** is for when the GM lets you roll something else.
+- When someone in the party was scouting, their bonus is added by itself: +1, or +2 with Incredible Scout.
+
+The GM's card shows who still has to roll. **Remind** brings a player's card back up. For a character without a player online, the GM rolls with the die.
+
+![The GM's card, before anyone has rolled](https://raw.githubusercontent.com/wiki/roileaf/pf2e-docker/images/card-initiative-gm.png)
+
+The GM sets the exploration activities with [the compass in the party strip](For-GMs#exploring). Turn these cards off with **Roll initiative from a card** in the [[Settings]].
+
+## Since your last turn
+
+As your character's turn starts, a card lists what happened to it since its last turn: damage and healing, new conditions, and what ended. This needs version 1.20.0 or newer.
+
+![Two hits and a new condition since Seoni's last turn](https://raw.githubusercontent.com/wiki/roileaf/pf2e-docker/images/card-since.png)
+
+It names an attacker only if you could see it and may know its name. Otherwise it only says **Damage**. An unidentified effect is never listed.
+
+Turn it off for yourself with **Since your last turn** in the [[Settings]].
+
 ## Saving throws
 
 When a spell or ability asks your creature for a save, the card says what it is, who used it and which save.
@@ -334,6 +360,22 @@ This needs version 1.18.0 or newer.
    ![The item is identified](https://raw.githubusercontent.com/wiki/roileaf/pf2e-docker/images/card-identify-done.png)
 
 Docker doesn't roll the check or tell the player how it went: the check is secret. After the break, the GM's card counts what is still unidentified.
+
+### Identify without a break
+
+Outside encounters, an unidentified item in your [Inventory tab](The-Dock#inventory) has a magnifying glass. This needs version 1.20.0 or newer.
+
+![An unidentified item, with its magnifying glass](https://raw.githubusercontent.com/wiki/roileaf/pf2e-docker/images/identify-item.png)
+
+Click it to ask the GM.
+
+![Waiting for the GM](https://raw.githubusercontent.com/wiki/roileaf/pf2e-docker/images/card-identify-ask.png)
+
+The GM gets a card. **Identify** opens the identify window for the item, and **Not identified** turns the request down. When the item is identified, your card shows what it is.
+
+![Seoni asks the GM](https://raw.githubusercontent.com/wiki/roileaf/pf2e-docker/images/card-identify-ask-gm.png)
+
+A GM's own click on the magnifying glass opens the window straight away. The clock doesn't move.
 
 ## Hazards
 

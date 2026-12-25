@@ -2,9 +2,21 @@ Drag the tracker, clock, dice tray or party frames to move them. Alt+double-clic
 
 ## Initiative tracker
 
-![The initiative tracker](https://raw.githubusercontent.com/wiki/roileaf/pf2e-docker/images/6-initiative-tracker.png)
+![The initiative tracker](https://raw.githubusercontent.com/wiki/roileaf/pf2e-docker/images/tracker-plates.png)
 
-Whoever acts now comes first, then everyone after them. A dashed line marks the next round. You see each creature's conditions, and the reactions of creatures you run.
+Whoever acts now comes first, then everyone after them. A dashed line marks the next round. You see the reactions of creatures you run, and an hourglass on those that have something ending this round.
+
+### Point at a creature
+
+A card shows its hit points, its reaction, and its conditions and effects with the time they have left. What ends soonest is on top. This needs version 1.20.0 or newer.
+
+![Valeros's card in the tracker, pointing at Heroism](https://raw.githubusercontent.com/wiki/roileaf/pf2e-docker/images/tracker-hover.png)
+
+Move onto the card and point at a row with an info icon to read its rules text. Click the creature for its full [creature card](#creature-card).
+
+On creatures they can't open, players see a word for the health, and only the effects its token shows. They never see an unidentified effect, not even on their own character.
+
+### Looks
 
 Each player picks the tracker's look for their own screen with **Initiative ribbon: look**:
 
@@ -18,7 +30,7 @@ Each player picks the tracker's look for their own screen with **Initiative ribb
 | **Spotlight** | A card for the one acting now, the rest small beside it |
 | **Carousel** | Framed portraits with their initiative and a name label. A long name ends in … and shows whole on hover |
 
-In every look but the strip, the one acting now also shows the next two effects or conditions to end, with the rounds left. When the turn changes, the cards glide to their new places, unless your system asks for less motion. PF2e Combater's action glyphs stay clickable in every look.
+When the turn changes, the cards glide to their new places, unless your system asks for less motion. PF2e Combater's action glyphs stay clickable in every look.
 
 Other settings: token images or portraits (plates look best with portraits), a see-through background (at 0 the names get a shadow to read on the map), whose turn it is highlighted, larger or both, and, for the GM, the turn buttons in a row or a column. See [[Settings]].
 

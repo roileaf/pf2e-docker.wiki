@@ -109,11 +109,26 @@ PF2e Docker remembers your choice.
 | Bed | Rest for the Night for the whole party. PF2e asks first |
 | **XP** | Opens the XP award. With milestones it says **Level up** |
 | Sack | Hands out loot from the selected chest or bodies. See [Loot](Cards-above-the-Dock#loot) |
+| Compass | Lists what everyone does while exploring. See [Exploring](#exploring) |
 | Tent | Calls a 10-minute break: everyone picks Treat Wounds, Repair, Identify, Refocus or something else, and the time passes once. See [10-minute break](Cards-above-the-Dock#10-minute-break) |
+
+![The party strip, with the compass at the end of its first row](https://raw.githubusercontent.com/wiki/roileaf/pf2e-docker/images/explore-strip.png)
 
 The results of a secret party check go to you alone. Each character has a row with their modifier, the d20 they rolled and their total. The total is filled green for a natural 20 and red for a natural 1.
 
 With a DC filled in, each row's edge and total take the colour of its degree of success: green for a critical success, blue for a success, amber for a failure and red for a critical failure. Criticals are filled. Point at a total to read its degree.
+
+### Exploring
+
+Click the compass to see each character's exploration activity. This needs version 1.20.0 or newer.
+
+![What each character does while exploring](https://raw.githubusercontent.com/wiki/roileaf/pf2e-docker/images/explore-list.png)
+
+Click a character to change theirs, then pick one. It is the same activity as on their character sheet. Click anywhere else to close the list.
+
+![The activities to pick from](https://raw.githubusercontent.com/wiki/roileaf/pf2e-docker/images/explore-activities.png)
+
+It counts when a fight starts: someone avoiding notice rolls Stealth for initiative, and a scout gives the party a bonus. See [Roll initiative](Cards-above-the-Dock#roll-initiative).
 
 ### Reroll with a hero point
 

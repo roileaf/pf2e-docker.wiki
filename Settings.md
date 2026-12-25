@@ -53,6 +53,8 @@ See [[Cards above the dock|Cards-above-the-Dock]].
 | --- | --- | --- | --- |
 | **Saves, hits and turn reminders** | Everyone | On | Show saves to roll, hits a raised shield can block, spells to sustain, a dying character's recovery check, Escape, Aid, Ready and what is left to do at the end of a turn above the dock. Outside encounters, also Repair, Refocus and the 10-minute break. Saves PF2e Afflictioner asks for show there too. |
 | **Show saves, hits and turn reminders** | You | On | Show these cards on your screen. The rolls stay in the chat either way. |
+| **Roll initiative from a card** | Everyone | On | When a fight starts, each player gets a card to roll initiative, with Stealth picked for a character who was avoiding notice. The GM sees who still has to roll. Needs the saves, hits and turn reminders, and version 1.20.0 or newer. |
+| **Since your last turn** | You | On | As your character's turn starts, a card lists the damage and healing it took, its new conditions and what ended. It only says what you could see happen. Needs the saves, hits and turn reminders, and version 1.20.0 or newer. |
 | **Damage card for the GM** | Everyone | On | Show the GM a card to apply an attack's damage: full, half or double, with Undo. Needs the saves, hits and turn reminders. |
 | **Move knocked-out characters in the initiative order** | Everyone | On | A character reduced to 0 Hit Points moves to directly before the creature whose turn it is. Undoing the damage moves them back. Left to PF2e Workbench when that does it. Needs version 1.16.0 or newer. |
 

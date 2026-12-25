@@ -76,7 +76,7 @@ Shift+click a die to add it to a pool, then roll the pool together.
 
 | Do this | What happens |
 | --- | --- |
-| Point at a creature | Its token lights up on the map |
+| Point at a creature | Its token lights up on the map. In the tracker, a card shows its conditions and effects |
 | Click | Shows the creature, or selects your own |
 | Shift+click | Targets it |
 | Double-click | Opens its sheet, if you own it |

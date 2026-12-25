@@ -254,6 +254,10 @@ Type part of a name in **Find an item**, or click an icon beside it to show one 
 
 Outside encounters, a damaged item has a hammer. See [Repair](Cards-above-the-Dock#repair).
 
+#### Identify something
+
+Outside encounters, an unidentified item has a magnifying glass. See [Identify without a break](Cards-above-the-Dock#identify-without-a-break).
+
 #### Give something to someone
 
 1. Open the item's menu, the same one that moves it, and choose **Give to…**
