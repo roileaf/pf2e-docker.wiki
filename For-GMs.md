@@ -101,7 +101,7 @@ PF2e Docker remembers your choice.
 | --- | --- |
 | Eye | Secret checks (crossed out) or a prompt in the chat (open) |
 | **Perception**, **Stealth** | That check for everyone at once |
-| **Fortitude**, **Reflex**, **Will** | That saving throw for everyone at once |
+| **Fort**, **Ref**, **Will** | That saving throw for everyone at once |
 | **⋯** | Any other check: a save, a skill or a lore |
 | **DC** | Type a DC to see each degree of success |
 | **Lvl** | Picks a DC by level, with the party's level marked. Harder steps take PF2e's rarity colours: uncommon for hard (+2), rare for very hard (+5), unique for incredibly hard (+10) |
@@ -112,7 +112,7 @@ PF2e Docker remembers your choice.
 | Compass | Lists what everyone does while exploring. See [Exploring](#exploring) |
 | Tent | Calls a 10-minute break: everyone picks Treat Wounds, Repair, Identify, Refocus or something else, and the time passes once. See [10-minute break](Cards-above-the-Dock#10-minute-break) |
 
-![The party strip, with the compass at the end of its first row](https://raw.githubusercontent.com/wiki/roileaf/pf2e-docker/images/explore-strip.png)
+![The party strip, with the compass beside the tent](https://raw.githubusercontent.com/wiki/roileaf/pf2e-docker/images/explore-strip.png)
 
 The results of a secret party check go to you alone. Each character has a row with their modifier, the d20 they rolled and their total. The total is filled green for a natural 20 and red for a natural 1.
 

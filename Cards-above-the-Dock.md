@@ -317,7 +317,7 @@ The card offers what would help right now:
 - **Repair**, when someone in the party carries something damaged. With several damaged items, you pick one. For another player's item, a GM has to be online.
 - **Refocus**, when you are missing Focus Points.
 - **Identify**, when the party carries something unidentified. See [Identify an item](#identify-an-item).
-- **Something else** is always there.
+- **Nothing listed here** is for anything else, or nothing at all. When nothing would help, there is only **OK**.
 
 ### Run the break (GM)
 
@@ -325,7 +325,7 @@ The card offers what would help right now:
 
    ![The tent in the party strip](https://raw.githubusercontent.com/wiki/roileaf/pf2e-docker/images/break-button.png)
 
-2. The card shows what each character does and how it went. **Remind** nudges a player. When no player is online for a character, you pick for them.
+2. The card shows what each character does and how it went. **Remind** nudges a player. When no player is online for a character, you pick for them, or leave them alone if they do nothing special. The count at the top is for the players who still have to answer.
 
    ![Everyone has chosen](https://raw.githubusercontent.com/wiki/roileaf/pf2e-docker/images/card-break-gm.png)
 
