@@ -44,7 +44,7 @@ Click a creature on the map, in the tracker or in the party frames, or your targ
 
 Or point at a creature on the map, in the tracker or in the party frames and press **Alt+C**. Press it again to close the card. With nothing pointed at, it opens for the creature on your dock.
 
-A GM's click on a token selects it instead of opening its card. Use Alt+C there, or the card button on the dock, left of the info icon. Both need version 1.19.2 or newer.
+A GM's click on a token selects it instead of opening its card. Use Alt+C there (version 1.19.2 or newer).
 
 ### Conditions and effects
 
@@ -93,6 +93,8 @@ Point at a token for a small tag with its distance, its health and one thing tha
 ![The party frames](https://raw.githubusercontent.com/wiki/roileaf/pf2e-docker/images/8-party-frames.png)
 
 Everyone's health, with their distance in a fight or their exploration activity outside one. By default the frames hide during encounters, because the tracker already shows the party. Turn off **Party frames: hide during encounters** to keep them.
+
+On one line, a row shows up to three conditions, or two and how many more: point at the number for their names. A distance or activity with no room beside the conditions is in the row's tooltip.
 
 To move the frames, drag them from anywhere: a row, a button on the GM's strip, or the gaps between them. Only the DC box doesn't move them. A click that slips a few pixels is still a click, so it won't drag them away.
 

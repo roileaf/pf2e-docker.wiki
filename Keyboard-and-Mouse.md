@@ -48,7 +48,6 @@ Change the keys in Foundry under **Configure Controls**, in the PF2e Docker sect
 | Face in the group view | Open that creature's own dock. Shift+click lets it go | Open its creature card |
 | Affliction (PF2e Afflictioner) | Read its stage, or ask for treatment | |
 | Macro | Run it | Edit or remove it. Drag to reorder, or onto a slot |
-| Card button (GM) | Open or close the creature card of the creature on the dock | |
 | Portrait | Open the sheet | Show its image to the players (GM) |
 | Journal or page in Journals (GM) | Open it. Shift+click pins it | Open, show to players, pin or unpin, link to this scene, forget |
 | Party member in the GM's empty dock | Select their token and pan to it | Open their card, or close it |
